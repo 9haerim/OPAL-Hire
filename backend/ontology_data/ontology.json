@@ -1,0 +1,9107 @@
+{
+ "version": "2026-12-03",
+ "source": "팀 온톨로지 확정본(NCS_Office_Team 5) · NCS 사무행정",
+ "status": "approved",
+ "updated": "2026-12-03",
+ "node_types": [
+  {
+   "id": "classification",
+   "label": "NCS 분류",
+   "color": "#8E9AA6",
+   "desc": "대·중·소·세분류로 이어지는 직무 분류",
+   "example": "세분류 사무행정"
+  },
+  {
+   "id": "unit",
+   "label": "능력단위",
+   "color": "#E0A458",
+   "desc": "직무를 이루는 일의 큰 단위",
+   "example": "문서 작성, 회의 운영"
+  },
+  {
+   "id": "element",
+   "label": "능력단위요소",
+   "color": "#5DADE2",
+   "desc": "능력단위를 이루는 구체적인 일",
+   "example": "문서 작성 계획하기"
+  },
+  {
+   "id": "criterion",
+   "label": "수행준거",
+   "color": "#9B8FE8",
+   "desc": "그 일을 해냈다고 볼 수 있는 기준",
+   "example": "요청된 업무 사항을 파악할 수 있다"
+  },
+  {
+   "id": "knowledge",
+   "label": "지식",
+   "color": "#4FC3A1",
+   "desc": "그 일에 필요한 앎",
+   "example": "부서의 업무 분장 내용"
+  },
+  {
+   "id": "skill",
+   "label": "기술",
+   "color": "#F28C8C",
+   "desc": "그 일에 필요한 할 줄 앎",
+   "example": "요구사항 분석 능력"
+  },
+  {
+   "id": "attitude",
+   "label": "태도",
+   "color": "#C9A0DC",
+   "desc": "그 일에 필요한 마음가짐",
+   "example": "일정 계획을 준수하려는 자세"
+  },
+  {
+   "id": "area",
+   "label": "직업기초능력 영역",
+   "color": "#F2C14E",
+   "desc": "직무와 상관없이 공통으로 필요한 능력 영역",
+   "example": "의사소통능력"
+  },
+  {
+   "id": "basic",
+   "label": "직업기초능력 하위능력",
+   "color": "#7FB3D5",
+   "desc": "기초능력 영역을 이루는 세부 능력",
+   "example": "경청 능력"
+  }
+ ],
+ "relation_types": [
+  {
+   "id": "subcategory",
+   "label": "하위 분류",
+   "desc": "분류 → 더 작은 분류",
+   "tree": "down"
+  },
+  {
+   "id": "unit_of",
+   "label": "능력단위 포함",
+   "desc": "세분류 → 능력단위",
+   "tree": "down"
+  },
+  {
+   "id": "element_of",
+   "label": "구성 요소",
+   "desc": "능력단위 → 능력단위요소",
+   "tree": "down"
+  },
+  {
+   "id": "criterion_of",
+   "label": "수행준거",
+   "desc": "능력단위요소 → 해냈다고 볼 기준",
+   "tree": "down"
+  },
+  {
+   "id": "needs_knowledge",
+   "label": "필요 지식",
+   "desc": "능력단위요소 → 필요한 지식",
+   "tree": "down"
+  },
+  {
+   "id": "needs_skill",
+   "label": "필요 기술",
+   "desc": "능력단위요소 → 필요한 기술",
+   "tree": "down"
+  },
+  {
+   "id": "needs_attitude",
+   "label": "필요 태도",
+   "desc": "능력단위요소 → 필요한 태도",
+   "tree": "down"
+  },
+  {
+   "id": "in_area",
+   "label": "소속 영역",
+   "desc": "하위능력 → 직업기초능력 영역",
+   "tree": "up"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "CU-001",
+   "label": "문서 작성",
+   "type": "unit",
+   "code": "0202030201_22v3",
+   "definition": "문서 작성이란 부서 내ㆍ외부에서 요청된 문서를 작성하기 위하여 내용을 계획하고 자료를 조사ㆍ정리ㆍ편집하여 목적에 맞는 문서를 완성하는 능력이다.",
+   "owl_class": {
+    "id": "Scope-CU-001",
+    "label": "문서 작성",
+    "comment": "문서 작성 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS-02020302"
+   }
+  },
+  {
+   "id": "CU-002",
+   "label": "문서 관리",
+   "type": "unit",
+   "code": "0202030202_22v3",
+   "definition": "문서 관리는 문서를 효율적으로 활용하기 위하여 문서 관리 규정에 따라 문서를 수·발신하고 정리하며, 보관하는 능력이다.",
+   "owl_class": {
+    "id": "Scope-CU-002",
+    "label": "문서 관리",
+    "comment": "문서 관리 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS-02020302"
+   }
+  },
+  {
+   "id": "CU-003",
+   "label": "자료 관리",
+   "type": "unit",
+   "code": "0202030203_22v4",
+   "definition": "자료 관리란 업무와 관련된 자료를 수집·분석하고 안전하게 관리하여 관련 부서에 제공함으로써 업무에 활용하게 하는 능력이다.",
+   "owl_class": {
+    "id": "Scope-CU-003",
+    "label": "자료 관리",
+    "comment": "자료 관리 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS-02020302"
+   }
+  },
+  {
+   "id": "CU-004",
+   "label": "회의 운영",
+   "type": "unit",
+   "code": "0202030206_22v4",
+   "definition": "회의 운영이란 원활한 회의 진행을 위하여 사전 준비, 운영 보조, 회의 후 정리 등과 관련한 업무를 수행하는 능력이다.",
+   "owl_class": {
+    "id": "Scope-CU-004",
+    "label": "회의 운영",
+    "comment": "회의 운영 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS-02020302"
+   }
+  },
+  {
+   "id": "CU-005",
+   "label": "사무행정 업무 관리",
+   "type": "unit",
+   "code": "0202030207_22v4",
+   "definition": "사무행정 업무 관리란 내·외부 업무 협력 요청사항을 접수하고, 내부의 원활한 업무 진행을 위해 구성원들을 지원하는 능력이다.",
+   "owl_class": {
+    "id": "Scope-CU-005",
+    "label": "사무행정 업무 관리",
+    "comment": "사무행정 업무 관리 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS-02020302"
+   }
+  },
+  {
+   "id": "CU-006",
+   "label": "사무환경 조성",
+   "type": "unit",
+   "code": "0202030208_22v4",
+   "definition": "사무환경 조성이란 구성원들의 업무 능률 향상을 위하여 사무기기 운용, 사무물품 관리, 사무환경 관리, 네트워크 관리 지원 등의 업무를 실행하는 능력이다.",
+   "owl_class": {
+    "id": "Scope-CU-006",
+    "label": "사무환경 조성",
+    "comment": "사무환경 조성 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS-02020302"
+   }
+  },
+  {
+   "id": "CU-007",
+   "label": "사무자동화 프로그램 활용",
+   "type": "unit",
+   "code": "0202030209_22v2",
+   "definition": "사무자동화 프로그램 활용이란 사무행정 처리에 수반되는 워드프로세서, 스프레드시트, 데이터베이스. 프레젠테이션 프로그램을 활용하여 사무문서작성 업무를 수행하는 능력이다.",
+   "owl_class": {
+    "id": "Scope-CU-007",
+    "label": "사무자동화 프로그램 활용",
+    "comment": "사무자동화 프로그램 활용 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS-02020302"
+   }
+  },
+  {
+   "id": "CU-008",
+   "label": "그룹웨어 활용",
+   "type": "unit",
+   "code": "0202030210_22v2",
+   "definition": "그룹웨어 활용이란 업무 효율성 향상을 위하여 조직 구성원들이 정보통신망으로 연결된 공동의 소프트웨어를 활용하여 사무행정 업무를 수행하는 능력이다.",
+   "owl_class": {
+    "id": "Scope-CU-008",
+    "label": "그룹웨어 활용",
+    "comment": "그룹웨어 활용 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS-02020302"
+   }
+  },
+  {
+   "id": "CU-009",
+   "label": "경영정보시각화",
+   "type": "unit",
+   "code": "0202030211_22v1",
+   "definition": "경영정보시각화란 기업 내외부의 정보를 효과적으로 전달하기 위해 시각적 요소를 사용하여 표현하는 능력이다.",
+   "owl_class": {
+    "id": "Scope-CU-009",
+    "label": "경영정보시각화",
+    "comment": "경영정보시각화 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS-02020302"
+   }
+  },
+  {
+   "id": "CE-001",
+   "label": "문서 작성 계획하기",
+   "type": "element",
+   "code": "0202030201_22v3.1",
+   "owl_class": {
+    "id": "Scope-CE-001",
+    "label": "문서 작성 계획하기",
+    "parent": "Scope-CU-001"
+   }
+  },
+  {
+   "id": "CE-002",
+   "label": "문서 작성 자료 조사하기",
+   "type": "element",
+   "code": "0202030201_22v3.2",
+   "owl_class": {
+    "id": "Scope-CE-002",
+    "label": "문서 작성 자료 조사하기",
+    "parent": "Scope-CU-001"
+   }
+  },
+  {
+   "id": "CE-003",
+   "label": "문서 작성 자료 정리하기",
+   "type": "element",
+   "code": "0202030201_22v3.3",
+   "owl_class": {
+    "id": "Scope-CE-003",
+    "label": "문서 작성 자료 정리하기",
+    "parent": "Scope-CU-001"
+   }
+  },
+  {
+   "id": "CE-004",
+   "label": "문서 완성하기",
+   "type": "element",
+   "code": "0202030201_22v3.4",
+   "owl_class": {
+    "id": "Scope-CE-004",
+    "label": "문서 완성하기",
+    "parent": "Scope-CU-001"
+   }
+  },
+  {
+   "id": "CE-005",
+   "label": "문서 수·발신하기",
+   "type": "element",
+   "code": "0202030202_22v3.1",
+   "owl_class": {
+    "id": "Scope-CE-005",
+    "label": "문서 수·발신하기",
+    "parent": "Scope-CU-002"
+   }
+  },
+  {
+   "id": "CE-006",
+   "label": "문서 정리하기",
+   "type": "element",
+   "code": "0202030202_22v3.2",
+   "owl_class": {
+    "id": "Scope-CE-006",
+    "label": "문서 정리하기",
+    "parent": "Scope-CU-002"
+   }
+  },
+  {
+   "id": "CE-007",
+   "label": "문서 보관‧보존하기",
+   "type": "element",
+   "code": "0202030202_22v3.3",
+   "owl_class": {
+    "id": "Scope-CE-007",
+    "label": "문서 보관‧보존하기",
+    "parent": "Scope-CU-002"
+   }
+  },
+  {
+   "id": "CE-008",
+   "label": "자료 수집하기",
+   "type": "element",
+   "code": "0202030203_22v4.1",
+   "owl_class": {
+    "id": "Scope-CE-008",
+    "label": "자료 수집하기",
+    "parent": "Scope-CU-003"
+   }
+  },
+  {
+   "id": "CE-009",
+   "label": "자료 가공하기",
+   "type": "element",
+   "code": "0202030203_22v4.2",
+   "owl_class": {
+    "id": "Scope-CE-009",
+    "label": "자료 가공하기",
+    "parent": "Scope-CU-003"
+   }
+  },
+  {
+   "id": "CE-010",
+   "label": "자료 활용하기",
+   "type": "element",
+   "code": "0202030203_22v4.3",
+   "owl_class": {
+    "id": "Scope-CE-010",
+    "label": "자료 활용하기",
+    "parent": "Scope-CU-003"
+   }
+  },
+  {
+   "id": "CE-011",
+   "label": "자료 보안 관리하기",
+   "type": "element",
+   "code": "0202030203_22v4.4",
+   "owl_class": {
+    "id": "Scope-CE-011",
+    "label": "자료 보안 관리하기",
+    "parent": "Scope-CU-003"
+   }
+  },
+  {
+   "id": "CE-012",
+   "label": "회의 준비하기",
+   "type": "element",
+   "code": "0202030206_22v4.1",
+   "owl_class": {
+    "id": "Scope-CE-012",
+    "label": "회의 준비하기",
+    "parent": "Scope-CU-004"
+   }
+  },
+  {
+   "id": "CE-013",
+   "label": "회의 운영 보조하기",
+   "type": "element",
+   "code": "0202030206_22v4.2",
+   "owl_class": {
+    "id": "Scope-CE-013",
+    "label": "회의 운영 보조하기",
+    "parent": "Scope-CU-004"
+   }
+  },
+  {
+   "id": "CE-014",
+   "label": "회의 후 정리하기",
+   "type": "element",
+   "code": "0202030206_22v4.3",
+   "owl_class": {
+    "id": "Scope-CE-014",
+    "label": "회의 후 정리하기",
+    "parent": "Scope-CU-004"
+   }
+  },
+  {
+   "id": "CE-015",
+   "label": "원격통신회의 지원하기",
+   "type": "element",
+   "code": "0202030206_22v4.4",
+   "owl_class": {
+    "id": "Scope-CE-015",
+    "label": "원격통신회의 지원하기",
+    "parent": "Scope-CU-004"
+   }
+  },
+  {
+   "id": "CE-016",
+   "label": "업무 접수하기",
+   "type": "element",
+   "code": "0202030207_22v4.1",
+   "owl_class": {
+    "id": "Scope-CE-016",
+    "label": "업무 접수하기",
+    "parent": "Scope-CU-005"
+   }
+  },
+  {
+   "id": "CE-017",
+   "label": "업무 지원하기",
+   "type": "element",
+   "code": "0202030207_22v4.2",
+   "owl_class": {
+    "id": "Scope-CE-017",
+    "label": "업무 지원하기",
+    "parent": "Scope-CU-005"
+   }
+  },
+  {
+   "id": "CE-018",
+   "label": "부서 일정 관리하기",
+   "type": "element",
+   "code": "0202030207_22v4.3",
+   "owl_class": {
+    "id": "Scope-CE-018",
+    "label": "부서 일정 관리하기",
+    "parent": "Scope-CU-005"
+   }
+  },
+  {
+   "id": "CE-019",
+   "label": "경비 처리하기",
+   "type": "element",
+   "code": "0202030207_22v4.4",
+   "owl_class": {
+    "id": "Scope-CE-019",
+    "label": "경비 처리하기",
+    "parent": "Scope-CU-005"
+   }
+  },
+  {
+   "id": "CE-020",
+   "label": "사무기기 운용하기",
+   "type": "element",
+   "code": "0202030208_22v4.1",
+   "owl_class": {
+    "id": "Scope-CE-020",
+    "label": "사무기기 운용하기",
+    "parent": "Scope-CU-006"
+   }
+  },
+  {
+   "id": "CE-021",
+   "label": "사무물품 관리하기",
+   "type": "element",
+   "code": "0202030208_22v4.2",
+   "owl_class": {
+    "id": "Scope-CE-021",
+    "label": "사무물품 관리하기",
+    "parent": "Scope-CU-006"
+   }
+  },
+  {
+   "id": "CE-022",
+   "label": "사무환경 관리하기",
+   "type": "element",
+   "code": "0202030208_22v4.3",
+   "owl_class": {
+    "id": "Scope-CE-022",
+    "label": "사무환경 관리하기",
+    "parent": "Scope-CU-006"
+   }
+  },
+  {
+   "id": "CE-023",
+   "label": "네트워크 관리지원하기",
+   "type": "element",
+   "code": "0202030208_22v4.4",
+   "owl_class": {
+    "id": "Scope-CE-023",
+    "label": "네트워크 관리지원하기",
+    "parent": "Scope-CU-006"
+   }
+  },
+  {
+   "id": "CE-024",
+   "label": "스마트워크시스템 관리지원하기",
+   "type": "element",
+   "code": "0202030208_22v4.5",
+   "owl_class": {
+    "id": "Scope-CE-024",
+    "label": "스마트워크시스템 관리지원하기",
+    "parent": "Scope-CU-006"
+   }
+  },
+  {
+   "id": "CE-025",
+   "label": "워드프로세서 프로그램 활용하기",
+   "type": "element",
+   "code": "0202030209_22v2.1",
+   "owl_class": {
+    "id": "Scope-CE-025",
+    "label": "워드프로세서 프로그램 활용하기",
+    "parent": "Scope-CU-007"
+   }
+  },
+  {
+   "id": "CE-026",
+   "label": "스프레드시트 프로그램 활용하기",
+   "type": "element",
+   "code": "0202030209_22v2.2",
+   "owl_class": {
+    "id": "Scope-CE-026",
+    "label": "스프레드시트 프로그램 활용하기",
+    "parent": "Scope-CU-007"
+   }
+  },
+  {
+   "id": "CE-027",
+   "label": "데이터베이스 프로그램 활용하기",
+   "type": "element",
+   "code": "0202030209_22v2.3",
+   "owl_class": {
+    "id": "Scope-CE-027",
+    "label": "데이터베이스 프로그램 활용하기",
+    "parent": "Scope-CU-007"
+   }
+  },
+  {
+   "id": "CE-028",
+   "label": "프레젠테이션 프로그램 활용하기",
+   "type": "element",
+   "code": "0202030209_22v2.4",
+   "owl_class": {
+    "id": "Scope-CE-028",
+    "label": "프레젠테이션 프로그램 활용하기",
+    "parent": "Scope-CU-007"
+   }
+  },
+  {
+   "id": "CE-029",
+   "label": "전자결재 활용하기",
+   "type": "element",
+   "code": "0202030210_22v2.1",
+   "owl_class": {
+    "id": "Scope-CE-029",
+    "label": "전자결재 활용하기",
+    "parent": "Scope-CU-008"
+   }
+  },
+  {
+   "id": "CE-030",
+   "label": "협업기능 활용하기",
+   "type": "element",
+   "code": "0202030210_22v2.2",
+   "owl_class": {
+    "id": "Scope-CE-030",
+    "label": "협업기능 활용하기",
+    "parent": "Scope-CU-008"
+   }
+  },
+  {
+   "id": "CE-031",
+   "label": "부가기능 활용하기",
+   "type": "element",
+   "code": "0202030210_22v2.3",
+   "owl_class": {
+    "id": "Scope-CE-031",
+    "label": "부가기능 활용하기",
+    "parent": "Scope-CU-008"
+   }
+  },
+  {
+   "id": "CE-032",
+   "label": "경영정보시각화 계획하기",
+   "type": "element",
+   "code": "0202030211_22v1.1",
+   "owl_class": {
+    "id": "Scope-CE-032",
+    "label": "경영정보시각화 계획하기",
+    "parent": "Scope-CU-009"
+   }
+  },
+  {
+   "id": "CE-033",
+   "label": "경영정보시각화 데이터 가공하기",
+   "type": "element",
+   "code": "0202030211_22v1.2",
+   "owl_class": {
+    "id": "Scope-CE-033",
+    "label": "경영정보시각화 데이터 가공하기",
+    "parent": "Scope-CU-009"
+   }
+  },
+  {
+   "id": "CE-034",
+   "label": "경영정보시각화요소 구현하기",
+   "type": "element",
+   "code": "0202030211_22v1.3",
+   "owl_class": {
+    "id": "Scope-CE-034",
+    "label": "경영정보시각화요소 구현하기",
+    "parent": "Scope-CU-009"
+   }
+  },
+  {
+   "id": "CE-035",
+   "label": "경영정보시각화결과 활용하기",
+   "type": "element",
+   "code": "0202030211_22v1.4",
+   "owl_class": {
+    "id": "Scope-CE-035",
+    "label": "경영정보시각화결과 활용하기",
+    "parent": "Scope-CU-009"
+   }
+  },
+  {
+   "id": "PC-001",
+   "label": "부서 내·외부에서 요청된 업무 사항을 파악할 수 있다.",
+   "type": "criterion",
+   "code": "1.1",
+   "owl_class": {
+    "id": "Scope-PC-001",
+    "label": "1.1 부서 내·외부에서 요청된 업무 사항을 파악할 수 있다.",
+    "parent": "Scope-CE-001-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-002",
+   "label": "문서 작성을 기안하기 위한 일정 계획을 수립할 수 있다.",
+   "type": "criterion",
+   "code": "1.2",
+   "owl_class": {
+    "id": "Scope-PC-002",
+    "label": "1.2 문서 작성을 기안하기 위한 일정 계획을 수립할 수 있다.",
+    "parent": "Scope-CE-001-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-003",
+   "label": "계획한 기안 일정 내에 협의된 내용을 보고할 수 있다.",
+   "type": "criterion",
+   "code": "1.3",
+   "owl_class": {
+    "id": "Scope-PC-003",
+    "label": "1.3 계획한 기안 일정 내에 협의된 내용을 보고할 수 있다.",
+    "parent": "Scope-CE-001-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-004",
+   "label": "문서 작성을 위해 필요한 자료를 파악할 수 있다.",
+   "type": "criterion",
+   "code": "2.1",
+   "owl_class": {
+    "id": "Scope-PC-004",
+    "label": "2.1 문서 작성을 위해 필요한 자료를 파악할 수 있다.",
+    "parent": "Scope-CE-002-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-005",
+   "label": "문서 작성 자료 탐색을 위한 매체를 선정할 수 있다.",
+   "type": "criterion",
+   "code": "2.2",
+   "owl_class": {
+    "id": "Scope-PC-005",
+    "label": "2.2 문서 작성 자료 탐색을 위한 매체를 선정할 수 있다.",
+    "parent": "Scope-CE-002-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-006",
+   "label": "각종 매체를 활용하여 필요한 정보를 수집할 수 있다.",
+   "type": "criterion",
+   "code": "2.3",
+   "owl_class": {
+    "id": "Scope-PC-006",
+    "label": "2.3 각종 매체를 활용하여 필요한 정보를 수집할 수 있다.",
+    "parent": "Scope-CE-002-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-007",
+   "label": "수집된 자료를 정리하기 위한 기준을 설정할 수 있다.",
+   "type": "criterion",
+   "code": "3.1",
+   "owl_class": {
+    "id": "Scope-PC-007",
+    "label": "3.1 수집된 자료를 정리하기 위한 기준을 설정할 수 있다.",
+    "parent": "Scope-CE-003-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-008",
+   "label": "자료 정리 기준에 따라 수집된 자료를 분류할 수 있다.",
+   "type": "criterion",
+   "code": "3.2",
+   "owl_class": {
+    "id": "Scope-PC-008",
+    "label": "3.2 자료 정리 기준에 따라 수집된 자료를 분류할 수 있다.",
+    "parent": "Scope-CE-003-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-009",
+   "label": "문서 작성 목적에 따라 분류된 자료를 선별할 수 있다.",
+   "type": "criterion",
+   "code": "3.3",
+   "owl_class": {
+    "id": "Scope-PC-009",
+    "label": "3.3 문서 작성 목적에 따라 분류된 자료를 선별할 수 있다.",
+    "parent": "Scope-CE-003-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-010",
+   "label": "업무용 프로그램을 활용하여 선별한 자료를 정리할 수 있다.",
+   "type": "criterion",
+   "code": "3.4",
+   "owl_class": {
+    "id": "Scope-PC-010",
+    "label": "3.4 업무용 프로그램을 활용하여 선별한 자료를 정리할 수 있다.",
+    "parent": "Scope-CE-003-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-011",
+   "label": "업무용 프로그램을 활용하여 기안 문서를 작성할 수 있다.",
+   "type": "criterion",
+   "code": "4.1",
+   "owl_class": {
+    "id": "Scope-PC-011",
+    "label": "4.1 업무용 프로그램을 활용하여 기안 문서를 작성할 수 있다.",
+    "parent": "Scope-CE-004-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-012",
+   "label": "요청자에게 작성한 문서 내용을 보고할 수 있다.",
+   "type": "criterion",
+   "code": "4.2",
+   "owl_class": {
+    "id": "Scope-PC-012",
+    "label": "4.2 요청자에게 작성한 문서 내용을 보고할 수 있다.",
+    "parent": "Scope-CE-004-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-013",
+   "label": "보고 내용에 대해 요청자가 요구하는 수정 내용을 조정할 수 있다.",
+   "type": "criterion",
+   "code": "4.3",
+   "owl_class": {
+    "id": "Scope-PC-013",
+    "label": "4.3  보고 내용에 대해 요청자가 요구하는 수정 내용을 조정할 수 있다.",
+    "parent": "Scope-CE-004-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-014",
+   "label": "수정 내용을 반영하여 완성된 문서를 요청자에게 보고할 수 있다.",
+   "type": "criterion",
+   "code": "4.4",
+   "owl_class": {
+    "id": "Scope-PC-014",
+    "label": "4.4 수정 내용을 반영하여 완성된 문서를 요청자에게 보고할 수 있다.",
+    "parent": "Scope-CE-004-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-015",
+   "label": "문서 관리 규정에 따라 지정된 장소에서 문서의 수ㆍ발신자를 확인할 수 있다.",
+   "type": "criterion",
+   "code": "1.1",
+   "owl_class": {
+    "id": "Scope-PC-015",
+    "label": "1.1 문서 관리 규정에 따라 지정된 장소에서 문서의 수ㆍ발신자를 확인할 수 있다.",
+    "parent": "Scope-CE-005-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-016",
+   "label": "문서 관리 규정에 따라 문서 대장에 수ㆍ발신 문서를 등록할 수 있다.",
+   "type": "criterion",
+   "code": "1.2",
+   "owl_class": {
+    "id": "Scope-PC-016",
+    "label": "1.2 문서 관리 규정에 따라 문서 대장에 수ㆍ발신 문서를 등록할 수 있다.",
+    "parent": "Scope-CE-005-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-017",
+   "label": "지정된 수신인별로 등록된 문서를 전달할 수 있다.",
+   "type": "criterion",
+   "code": "1.3",
+   "owl_class": {
+    "id": "Scope-PC-017",
+    "label": "1.3 지정된 수신인별로 등록된 문서를 전달할 수 있다.",
+    "parent": "Scope-CE-005-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-018",
+   "label": "문서 관리 규정에 따라 문서를 편철할 수 있다.",
+   "type": "criterion",
+   "code": "2.1",
+   "owl_class": {
+    "id": "Scope-PC-018",
+    "label": "2.1 문서 관리 규정에 따라 문서를 편철할 수 있다.",
+    "parent": "Scope-CE-006-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-019",
+   "label": "문서 관리 규정에 따라 구성원들이 손쉽게 문서를 활용하도록 문서를 정리할 수 있다.",
+   "type": "criterion",
+   "code": "2.2",
+   "owl_class": {
+    "id": "Scope-PC-019",
+    "label": "2.2 문서 관리 규정에 따라 구성원들이 손쉽게 문서를 활용하도록 문서를 정리할 수 있다.",
+    "parent": "Scope-CE-006-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-020",
+   "label": "보안 및 기간 등에 따라 활용이 완료된 문서를 재편철할 수 있다.",
+   "type": "criterion",
+   "code": "2.3",
+   "owl_class": {
+    "id": "Scope-PC-020",
+    "label": "2.3 보안 및 기간 등에 따라 활용이 완료된 문서를 재편철할 수 있다.",
+    "parent": "Scope-CE-006-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-021",
+   "label": "문서 관리 규정에 따라 관리 대장에 등록된 문서를 보관할 수 있다.",
+   "type": "criterion",
+   "code": "3.1",
+   "owl_class": {
+    "id": "Scope-PC-021",
+    "label": "3.1 문서 관리 규정에 따라 관리 대장에 등록된 문서를 보관할 수 있다.",
+    "parent": "Scope-CE-007-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-022",
+   "label": "문서 관리 규정에 따라 이관된 문서를 관리 대장에 등록할 수 있다.",
+   "type": "criterion",
+   "code": "3.2",
+   "owl_class": {
+    "id": "Scope-PC-022",
+    "label": "3.2 문서 관리 규정에 따라 이관된 문서를 관리 대장에 등록할 수 있다.",
+    "parent": "Scope-CE-007-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-023",
+   "label": "보존 중인 문서 중 보존 사유가 소멸된 문서를 폐기할 수 있다.",
+   "type": "criterion",
+   "code": "3.3",
+   "owl_class": {
+    "id": "Scope-PC-023",
+    "label": "3.3 보존 중인 문서 중 보존 사유가 소멸된 문서를 폐기할 수 있다.",
+    "parent": "Scope-CE-007-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-024",
+   "label": "부서 업무에 필요한 자료의 종류와 생성정보를 파악할 수 있다.",
+   "type": "criterion",
+   "code": "1.1",
+   "owl_class": {
+    "id": "Scope-PC-024",
+    "label": "1.1 부서 업무에 필요한 자료의 종류와 생성정보를 파악할 수 있다.",
+    "parent": "Scope-CE-008-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-025",
+   "label": "필요한 자료를 획득하기 위한 수집 방법을 결정할 수 있다.",
+   "type": "criterion",
+   "code": "1.2",
+   "owl_class": {
+    "id": "Scope-PC-025",
+    "label": "1.2 필요한 자료를 획득하기 위한 수집 방법을 결정할 수 있다.",
+    "parent": "Scope-CE-008-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-026",
+   "label": "결정된 수집 방법에 필요한 도구를 사용하여 자료를 수집할 수 있다.",
+   "type": "criterion",
+   "code": "1.3",
+   "owl_class": {
+    "id": "Scope-PC-026",
+    "label": "1.3 결정된 수집 방법에 필요한 도구를 사용하여 자료를 수집할 수 있다.",
+    "parent": "Scope-CE-008-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-027",
+   "label": "수집된 자료의 특성을 파악할 수 있다.",
+   "type": "criterion",
+   "code": "2.1",
+   "owl_class": {
+    "id": "Scope-PC-027",
+    "label": "2.1 수집된 자료의 특성을 파악할 수 있다.",
+    "parent": "Scope-CE-009-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-028",
+   "label": "자료 분석에 적합한 분석 기법을 활용할 수 있다.",
+   "type": "criterion",
+   "code": "2.2",
+   "owl_class": {
+    "id": "Scope-PC-028",
+    "label": "2.2 자료 분석에 적합한 분석 기법을 활용할 수 있다.",
+    "parent": "Scope-CE-009-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-029",
+   "label": "수집된 자료를 활용 목적에 따라 분석하여 구조화할 수 있다.",
+   "type": "criterion",
+   "code": "2.3",
+   "owl_class": {
+    "id": "Scope-PC-029",
+    "label": "2.3 수집된 자료를 활용 목적에 따라 분석하여 구조화할 수 있다.",
+    "parent": "Scope-CE-009-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-030",
+   "label": "수집·가공된 자료를 필요부서에 제공할 수 있다.",
+   "type": "criterion",
+   "code": "3.1",
+   "owl_class": {
+    "id": "Scope-PC-030",
+    "label": "3.1 수집·가공된 자료를 필요부서에 제공할 수 있다.",
+    "parent": "Scope-CE-010-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-031",
+   "label": "수집·가공된 자료를 담당업무에 활용할 수 있다.",
+   "type": "criterion",
+   "code": "3.2",
+   "owl_class": {
+    "id": "Scope-PC-031",
+    "label": "3.2 수집·가공된 자료를 담당업무에 활용할 수 있다.",
+    "parent": "Scope-CE-010-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-032",
+   "label": "분석된 자료를 담당업무에 활용할 수 있다.",
+   "type": "criterion",
+   "code": "3.3",
+   "owl_class": {
+    "id": "Scope-PC-032",
+    "label": "3.3 분석된 자료를 담당업무에 활용할 수 있다.",
+    "parent": "Scope-CE-010-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-033",
+   "label": "보안 규정에 따라 자료의 보안 등급을 파악할 수 있다.",
+   "type": "criterion",
+   "code": "4.1",
+   "owl_class": {
+    "id": "Scope-PC-033",
+    "label": "4.1 보안 규정에 따라 자료의 보안 등급을 파악할 수 있다.",
+    "parent": "Scope-CE-011-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-034",
+   "label": "보안 규정에서 정한 보안 등급별 보안조치 내용을 확인할 수 있다.",
+   "type": "criterion",
+   "code": "4.2",
+   "owl_class": {
+    "id": "Scope-PC-034",
+    "label": "4.2 보안 규정에서 정한 보안 등급별 보안조치 내용을 확인할 수 있다.",
+    "parent": "Scope-CE-011-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-035",
+   "label": "자료의 수집, 분석, 활용 과정에서 정보를 안전하게 관리할 수 있다.",
+   "type": "criterion",
+   "code": "4.3",
+   "owl_class": {
+    "id": "Scope-PC-035",
+    "label": "4.3 자료의 수집, 분석, 활용 과정에서 정보를 안전하게 관리할 수 있다.",
+    "parent": "Scope-CE-011-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-036",
+   "label": "회의 목적에 따라 회의 운영을 계획할 수 있다.",
+   "type": "criterion",
+   "code": "1.1",
+   "owl_class": {
+    "id": "Scope-PC-036",
+    "label": "1.1 회의 목적에 따라 회의 운영을 계획할 수 있다.",
+    "parent": "Scope-CE-012-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-037",
+   "label": "회의 시작 전에 회의 참석 대상자에게 참석여부를 확인할 수 있다.",
+   "type": "criterion",
+   "code": "1.2",
+   "owl_class": {
+    "id": "Scope-PC-037",
+    "label": "1.2 회의 시작 전에 회의 참석 대상자에게 참석여부를 확인할 수 있다.",
+    "parent": "Scope-CE-012-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-038",
+   "label": "회의 목적에 적합한 장소를 예약할 수 있다.",
+   "type": "criterion",
+   "code": "1.3",
+   "owl_class": {
+    "id": "Scope-PC-038",
+    "label": "1.3 회의 목적에 적합한 장소를 예약할 수 있다.",
+    "parent": "Scope-CE-012-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-039",
+   "label": "회의 참석 대상자에게 회의 관련 내용을 안내할 수 있다.",
+   "type": "criterion",
+   "code": "1.4",
+   "owl_class": {
+    "id": "Scope-PC-039",
+    "label": "1.4 회의 참석 대상자에게 회의 관련 내용을 안내할 수 있다.",
+    "parent": "Scope-CE-012-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-040",
+   "label": "회의 목적에 따라 필요한 물품과 장비를 준비할 수 있다.",
+   "type": "criterion",
+   "code": "1.5",
+   "owl_class": {
+    "id": "Scope-PC-040",
+    "label": "1.5 회의 목적에 따라 필요한 물품과 장비를 준비할 수 있다.",
+    "parent": "Scope-CE-012-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-041",
+   "label": "회의 시작 시 참석 예정자의 불참 사유를 파악할 수 있다.",
+   "type": "criterion",
+   "code": "2.1",
+   "owl_class": {
+    "id": "Scope-PC-041",
+    "label": "2.1 회의 시작 시 참석 예정자의 불참 사유를 파악할 수 있다.",
+    "parent": "Scope-CE-013-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-042",
+   "label": "회의 주최자에게 파악한 불참 사유를 보고할 수 있다.",
+   "type": "criterion",
+   "code": "2.2",
+   "owl_class": {
+    "id": "Scope-PC-042",
+    "label": "2.2 회의 주최자에게 파악한 불참 사유를 보고할 수 있다.",
+    "parent": "Scope-CE-013-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-043",
+   "label": "회의 운영 규정에 따라 회의 운영 근거 자료를 생성할 수 있다.",
+   "type": "criterion",
+   "code": "2.3",
+   "owl_class": {
+    "id": "Scope-PC-043",
+    "label": "2.3 회의 운영 규정에 따라 회의 운영 근거 자료를 생성할 수 있다.",
+    "parent": "Scope-CE-013-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-044",
+   "label": "회의 진행에 있어서 추가적인 요청사항에 대처할 수 있다.",
+   "type": "criterion",
+   "code": "2.4",
+   "owl_class": {
+    "id": "Scope-PC-044",
+    "label": "2.4 회의 진행에 있어서 추가적인 요청사항에 대처할 수 있다.",
+    "parent": "Scope-CE-013-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-045",
+   "label": "회의 후 회의 장소를 원래 상태로 정리할 수 있다.",
+   "type": "criterion",
+   "code": "3.1",
+   "owl_class": {
+    "id": "Scope-PC-045",
+    "label": "3.1 회의 후 회의 장소를 원래 상태로 정리할 수 있다.",
+    "parent": "Scope-CE-014-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-046",
+   "label": "문서 관리 규정에 따라 회의 결과에 따른 각종 자료를 보존할 수 있다.",
+   "type": "criterion",
+   "code": "3.2",
+   "owl_class": {
+    "id": "Scope-PC-046",
+    "label": "3.2 문서 관리 규정에 따라 회의 결과에 따른 각종 자료를 보존할 수 있다.",
+    "parent": "Scope-CE-014-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-047",
+   "label": "회의 운영 규정에 따라 회의 후 결과보고서를 작성할 수 있다.",
+   "type": "criterion",
+   "code": "3.3",
+   "owl_class": {
+    "id": "Scope-PC-047",
+    "label": "3.3 회의 운영 규정에 따라 회의 후 결과보고서를 작성할 수 있다.",
+    "parent": "Scope-CE-014-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-048",
+   "label": "회의 운영 규정에 따라 회의 결과를 관련자에게 공지할 수 있다.",
+   "type": "criterion",
+   "code": "3.4",
+   "owl_class": {
+    "id": "Scope-PC-048",
+    "label": "3.4 회의 운영 규정에 따라 회의 결과를 관련자에게 공지할 수 있다.",
+    "parent": "Scope-CE-014-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-049",
+   "label": "원격통신 시설을 통해 다른 장소에 있는 기관이나 부서 간의 회의 진행을 지원할 수 있다.",
+   "type": "criterion",
+   "code": "4.1",
+   "owl_class": {
+    "id": "Scope-PC-049",
+    "label": "4.1 원격통신 시설을 통해 다른 장소에 있는 기관이나 부서 간의 회의 진행을 지원할 수 있다.",
+    "parent": "Scope-CE-015-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-050",
+   "label": "원격통신 프로그램을 각 단말기에 설치하여 회의 참석자를 지원할 수 있다.",
+   "type": "criterion",
+   "code": "4.2",
+   "owl_class": {
+    "id": "Scope-PC-050",
+    "label": "4.2 원격통신 프로그램을 각 단말기에 설치하여 회의 참석자를 지원할 수 있다.",
+    "parent": "Scope-CE-015-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-051",
+   "label": "원격통신회의 운영 규정에 따라 회의 운영 근거 자료를 생성할 수 있다.",
+   "type": "criterion",
+   "code": "4.3",
+   "owl_class": {
+    "id": "Scope-PC-051",
+    "label": "4.3 원격통신회의 운영 규정에 따라 회의 운영 근거 자료를 생성할 수 있다.",
+    "parent": "Scope-CE-015-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-052",
+   "label": "원격통신회의 종료 후 회의 내용을 보존할 수 있다.",
+   "type": "criterion",
+   "code": "4.4",
+   "owl_class": {
+    "id": "Scope-PC-052",
+    "label": "4.4 원격통신회의 종료 후 회의 내용을 보존할 수 있다.",
+    "parent": "Scope-CE-015-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-053",
+   "label": "다양한 수단을 통하여 외부로부터의 요청사항을 접수할 수 있다.",
+   "type": "criterion",
+   "code": "1.1",
+   "owl_class": {
+    "id": "Scope-PC-053",
+    "label": "1.1 다양한 수단을 통하여 외부로부터의 요청사항을 접수할 수 있다.",
+    "parent": "Scope-CE-016-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-054",
+   "label": "요청사항 접수 후 업무 범위를 명확하게 구분할 수 있다.",
+   "type": "criterion",
+   "code": "1.2",
+   "owl_class": {
+    "id": "Scope-PC-054",
+    "label": "1.2 요청사항 접수 후 업무 범위를 명확하게 구분할 수 있다.",
+    "parent": "Scope-CE-016-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-055",
+   "label": "업무 범위에 따라 필요한 협조 내용을 파악할 수 있다.",
+   "type": "criterion",
+   "code": "1.3",
+   "owl_class": {
+    "id": "Scope-PC-055",
+    "label": "1.3 업무 범위에 따라 필요한 협조 내용을 파악할 수 있다.",
+    "parent": "Scope-CE-016-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-056",
+   "label": "직제 규정이나 업무 분장 내용에 따라 해당 담당자에게 업무를 전달할 수 있다.",
+   "type": "criterion",
+   "code": "1.4",
+   "owl_class": {
+    "id": "Scope-PC-056",
+    "label": "1.4 직제 규정이나 업무 분장 내용에 따라 해당 담당자에게 업무를 전달할 수 있다.",
+    "parent": "Scope-CE-016-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-057",
+   "label": "부서 구성원의 요청사항에 맞게 업무를 처리할 수 있다.",
+   "type": "criterion",
+   "code": "2.1",
+   "owl_class": {
+    "id": "Scope-PC-057",
+    "label": "2.1 부서 구성원의 요청사항에 맞게 업무를 처리할 수 있다.",
+    "parent": "Scope-CE-017-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-058",
+   "label": "요청받은 업무에 수정사항이 발생한 경우 요청자와의 협의를 통해 수정내용을 업무 담당자에게 전달할 수 있다.",
+   "type": "criterion",
+   "code": "2.2",
+   "owl_class": {
+    "id": "Scope-PC-058",
+    "label": "2.2 요청받은 업무에 수정사항이 발생한 경우 요청자와의 협의를 통해 수정내용을 업무 담당자에게 전달할 수 있다.",
+    "parent": "Scope-CE-017-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-059",
+   "label": "요청자에게 업무 처리 결과를 회신하여 그 결과를 확인할 수 있다.",
+   "type": "criterion",
+   "code": "2.3",
+   "owl_class": {
+    "id": "Scope-PC-059",
+    "label": "2.3 요청자에게 업무 처리 결과를 회신하여 그 결과를 확인할 수 있다.",
+    "parent": "Scope-CE-017-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-060",
+   "label": "공지 게시 기준에 따라 업무 처리 결과를 지정된 장소에 공지할 수 있다.",
+   "type": "criterion",
+   "code": "2.4",
+   "owl_class": {
+    "id": "Scope-PC-060",
+    "label": "2.4 공지 게시 기준에 따라 업무 처리 결과를 지정된 장소에 공지할 수 있다.",
+    "parent": "Scope-CE-017-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-061",
+   "label": "부서의 업무일정을 관리하기 위해 구성원들에게 개인의 일정을 요청할 수 있다.",
+   "type": "criterion",
+   "code": "3.1",
+   "owl_class": {
+    "id": "Scope-PC-061",
+    "label": "3.1 부서의 업무일정을 관리하기 위해 구성원들에게 개인의 일정을 요청할 수 있다.",
+    "parent": "Scope-CE-018-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-062",
+   "label": "추후 변동 사항을 반영하여 일정을 조율할 수 있다.",
+   "type": "criterion",
+   "code": "3.2",
+   "owl_class": {
+    "id": "Scope-PC-062",
+    "label": "3.2 추후 변동 사항을 반영하여 일정을 조율할 수 있다.",
+    "parent": "Scope-CE-018-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-063",
+   "label": "조정된 개인 일정을 토대로 최종 일정을 확정할 수 있다.",
+   "type": "criterion",
+   "code": "3.3",
+   "owl_class": {
+    "id": "Scope-PC-063",
+    "label": "3.3 조정된 개인 일정을 토대로 최종 일정을 확정할 수 있다.",
+    "parent": "Scope-CE-018-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-064",
+   "label": "업무 규정에 따라 확정된 최종 일정을 공지할 수 있다.",
+   "type": "criterion",
+   "code": "3.4",
+   "owl_class": {
+    "id": "Scope-PC-064",
+    "label": "3.4 업무 규정에 따라 확정된 최종 일정을 공지할 수 있다.",
+    "parent": "Scope-CE-018-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-065",
+   "label": "회사 규정에 따라 계정별·기준별로 경비사용내역을 분류할 수 있다.",
+   "type": "criterion",
+   "code": "4.1",
+   "owl_class": {
+    "id": "Scope-PC-065",
+    "label": "4.1 회사 규정에 따라 계정별·기준별로 경비사용내역을 분류할 수 있다.",
+    "parent": "Scope-CE-019-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-066",
+   "label": "경비내역 별 필요 증빙서류에 근거하여 사용경비내역을 작성할 수 있다.",
+   "type": "criterion",
+   "code": "4.2",
+   "owl_class": {
+    "id": "Scope-PC-066",
+    "label": "4.2 경비내역 별 필요 증빙서류에 근거하여 사용경비내역을 작성할 수 있다.",
+    "parent": "Scope-CE-019-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-067",
+   "label": "예산 현황 파악을 위해 항목별 예산내역·지출내역을 분석할 수 있다.",
+   "type": "criterion",
+   "code": "4.3",
+   "owl_class": {
+    "id": "Scope-PC-067",
+    "label": "4.3 예산 현황 파악을 위해 항목별 예산내역·지출내역을 분석할 수 있다.",
+    "parent": "Scope-CE-019-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-068",
+   "label": "매뉴얼에 따라 사무기기를 원활하게 조작할 수 있다.",
+   "type": "criterion",
+   "code": "1.1",
+   "owl_class": {
+    "id": "Scope-PC-068",
+    "label": "1.1 매뉴얼에 따라 사무기기를 원활하게 조작할 수 있다.",
+    "parent": "Scope-CE-020-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-069",
+   "label": "사무기기 운용 중에 발생한 문제의 원인을 파악할 수 있다.",
+   "type": "criterion",
+   "code": "1.2",
+   "owl_class": {
+    "id": "Scope-PC-069",
+    "label": "1.2 사무기기 운용 중에 발생한 문제의 원인을 파악할 수 있다.",
+    "parent": "Scope-CE-020-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-070",
+   "label": "사무기기 운용 중에 발생한 문제를 해결할 수 있다.",
+   "type": "criterion",
+   "code": "1.3",
+   "owl_class": {
+    "id": "Scope-PC-070",
+    "label": "1.3 사무기기 운용 중에 발생한 문제를 해결할 수 있다.",
+    "parent": "Scope-CE-020-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-071",
+   "label": "사무물품 관리대장을 규정에 맞추어 작성할 수 있다.",
+   "type": "criterion",
+   "code": "2.1",
+   "owl_class": {
+    "id": "Scope-PC-071",
+    "label": "2.1 사무물품 관리대장을 규정에 맞추어 작성할 수 있다.",
+    "parent": "Scope-CE-021-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-072",
+   "label": "사무물품 관리 대장과 비교하여 수량과 위치, 상태를 점검할 수 있다.",
+   "type": "criterion",
+   "code": "2.2",
+   "owl_class": {
+    "id": "Scope-PC-072",
+    "label": "2.2 사무물품 관리 대장과 비교하여 수량과 위치, 상태를 점검할 수 있다.",
+    "parent": "Scope-CE-021-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-073",
+   "label": "사무물품의 구매가 필요한 경우 담당부서에 구매를 요청할 수 있다.",
+   "type": "criterion",
+   "code": "2.3",
+   "owl_class": {
+    "id": "Scope-PC-073",
+    "label": "2.3 사무물품의 구매가 필요한 경우 담당부서에 구매를 요청할 수 있다.",
+    "parent": "Scope-CE-021-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-074",
+   "label": "사무소모품의 품목별로 재고량을 확인하여 필요 수량을 확보할 수 있다.",
+   "type": "criterion",
+   "code": "2.4",
+   "owl_class": {
+    "id": "Scope-PC-074",
+    "label": "2.4 사무소모품의 품목별로 재고량을 확인하여 필요 수량을 확보할 수 있다.",
+    "parent": "Scope-CE-021-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-075",
+   "label": "사무물품의 내구연한 경과 및 파손 물품은 관련 규정에 의거하여, 불용 처분할 수 있다.",
+   "type": "criterion",
+   "code": "2.5",
+   "owl_class": {
+    "id": "Scope-PC-075",
+    "label": "2.5 사무물품의 내구연한 경과 및 파손 물품은 관련 규정에 의거하여, 불용 처분할 수 있다.",
+    "parent": "Scope-CE-021-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-076",
+   "label": "사무실의 청결ㆍ노후상태에 따라 필요시 환경미화ㆍ보수 관리를 실시할 수 있다.",
+   "type": "criterion",
+   "code": "3.1",
+   "owl_class": {
+    "id": "Scope-PC-076",
+    "label": "3.1 사무실의 청결ㆍ노후상태에 따라 필요시 환경미화ㆍ보수 관리를 실시할 수 있다.",
+    "parent": "Scope-CE-022-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-077",
+   "label": "사무실의 조명과 냉ㆍ난방 상태에 따라 문제 발생 시 조치할 수 있다.",
+   "type": "criterion",
+   "code": "3.2",
+   "owl_class": {
+    "id": "Scope-PC-077",
+    "label": "3.2 사무실의 조명과 냉ㆍ난방 상태에 따라 문제 발생 시 조치할 수 있다.",
+    "parent": "Scope-CE-022-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-078",
+   "label": "업무 조정, 근무방식 변경 및 부서원의 의견에 따라 사무실 기기 및 물품을 재배치할 수 있다.",
+   "type": "criterion",
+   "code": "3.3",
+   "owl_class": {
+    "id": "Scope-PC-078",
+    "label": "3.3 업무 조정, 근무방식 변경 및 부서원의 의견에 따라 사무실 기기 및 물품을 재배치할 수 있다.",
+    "parent": "Scope-CE-022-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-079",
+   "label": "부서의 네트워크 장비의 정상작동 여부를 확인할 수 있다.",
+   "type": "criterion",
+   "code": "4.1",
+   "owl_class": {
+    "id": "Scope-PC-079",
+    "label": "4.1 부서의 네트워크 장비의 정상작동 여부를 확인할 수 있다.",
+    "parent": "Scope-CE-023-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-080",
+   "label": "컴퓨터와 사무기기의 유·무선 네트워크에 대한 관리를 지원할 수 있다.",
+   "type": "criterion",
+   "code": "4.2",
+   "owl_class": {
+    "id": "Scope-PC-080",
+    "label": "4.2 컴퓨터와 사무기기의 유·무선 네트워크에 대한 관리를 지원할 수 있다.",
+    "parent": "Scope-CE-023-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-081",
+   "label": "네트워크 오류 발생 시 대응 매뉴얼에 따라 조치할 수 있다.",
+   "type": "criterion",
+   "code": "4.3",
+   "owl_class": {
+    "id": "Scope-PC-081",
+    "label": "4.3 네트워크 오류 발생 시 대응 매뉴얼에 따라 조치할 수 있다.",
+    "parent": "Scope-CE-023-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-082",
+   "label": "스마트워크시스템 사용을 위한 네트워크 환경설정을 지원할 수 있다.",
+   "type": "criterion",
+   "code": "5.1",
+   "owl_class": {
+    "id": "Scope-PC-082",
+    "label": "5.1 스마트워크시스템 사용을 위한 네트워크 환경설정을 지원할 수 있다.",
+    "parent": "Scope-CE-024-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-083",
+   "label": "스마트워크시스템 사용 시 필요한 장비를 지원할 수 있다.",
+   "type": "criterion",
+   "code": "5.2",
+   "owl_class": {
+    "id": "Scope-PC-083",
+    "label": "5.2 스마트워크시스템 사용 시 필요한 장비를 지원할 수 있다.",
+    "parent": "Scope-CE-024-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-084",
+   "label": "스마트워크시스템 사용 매뉴얼을 제공할 수 있다.",
+   "type": "criterion",
+   "code": "5.3",
+   "owl_class": {
+    "id": "Scope-PC-084",
+    "label": "5.3 스마트워크시스템 사용 매뉴얼을 제공할 수 있다.",
+    "parent": "Scope-CE-024-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-085",
+   "label": "스마트워크시스템 사용 시 오류 발생에 대해 조치할 수 있다.",
+   "type": "criterion",
+   "code": "5.4",
+   "owl_class": {
+    "id": "Scope-PC-085",
+    "label": "5.4 스마트워크시스템 사용 시 오류 발생에 대해 조치할 수 있다.",
+    "parent": "Scope-CE-024-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-086",
+   "label": "워드프로세서 프로그램을 활용하여 다양한 형식의 문서를 편집할 수 있다.",
+   "type": "criterion",
+   "code": "1.1",
+   "owl_class": {
+    "id": "Scope-PC-086",
+    "label": "1.1 워드프로세서 프로그램을 활용하여 다양한 형식의 문서를 편집할 수 있다.",
+    "parent": "Scope-CE-025-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-087",
+   "label": "워드프로세서 프로그램을 활용하여 부서의 요청사항에 맞게 문서를 작성할 수 있다.",
+   "type": "criterion",
+   "code": "1.2",
+   "owl_class": {
+    "id": "Scope-PC-087",
+    "label": "1.2 워드프로세서 프로그램을 활용하여 부서의 요청사항에 맞게 문서를 작성할 수 있다.",
+    "parent": "Scope-CE-025-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-088",
+   "label": "워드프로세서 프로그램을 활용하여 부서의 요청사항에 맞게 작성한 문서를 요구자에게 제공할 수 있다.",
+   "type": "criterion",
+   "code": "1.3",
+   "owl_class": {
+    "id": "Scope-PC-088",
+    "label": "1.3 워드프로세서 프로그램을 활용하여 부서의 요청사항에 맞게 작성한 문서를 요구자에게 제공할 수 있다.",
+    "parent": "Scope-CE-025-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-089",
+   "label": "스프레드시트 프로그램을 활용하여 데이터 계산식 및 데이터 분석도구를 사용할 수 있다.",
+   "type": "criterion",
+   "code": "2.1",
+   "owl_class": {
+    "id": "Scope-PC-089",
+    "label": "2.1 스프레드시트 프로그램을 활용하여 데이터 계산식 및 데이터 분석도구를 사용할 수 있다.",
+    "parent": "Scope-CE-026-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-090",
+   "label": "스프레드시트 프로그램을 활용하여 부서의 요청사항에 맞게 문서를 작성할 수 있다.",
+   "type": "criterion",
+   "code": "2.2",
+   "owl_class": {
+    "id": "Scope-PC-090",
+    "label": "2.2 스프레드시트 프로그램을 활용하여 부서의 요청사항에 맞게 문서를 작성할 수 있다.",
+    "parent": "Scope-CE-026-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-091",
+   "label": "스프레드시트 프로그램을 활용하여 부서의 요청사항에 맞게 작성한 문서를 요구자에게 제공할 수 있다.",
+   "type": "criterion",
+   "code": "2.3",
+   "owl_class": {
+    "id": "Scope-PC-091",
+    "label": "2.3 스프레드시트 프로그램을 활용하여 부서의 요청사항에 맞게 작성한 문서를 요구자에게 제공할 수 있다.",
+    "parent": "Scope-CE-026-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-092",
+   "label": "데이터베이스 프로그램을 활용하여 데이터베이스 파일을 관리할 수 있다.",
+   "type": "criterion",
+   "code": "3.1",
+   "owl_class": {
+    "id": "Scope-PC-092",
+    "label": "3.1 데이터베이스 프로그램을 활용하여 데이터베이스 파일을 관리할 수 있다.",
+    "parent": "Scope-CE-027-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-093",
+   "label": "데이터베이스 프로그램을 활용하여 부서의 요청사항에 맞게 데이터를 분석하여 문서를 작성할 수 있다.",
+   "type": "criterion",
+   "code": "3.2",
+   "owl_class": {
+    "id": "Scope-PC-093",
+    "label": "3.2 데이터베이스 프로그램을 활용하여 부서의 요청사항에 맞게 데이터를 분석하여 문서를 작성할 수 있다.",
+    "parent": "Scope-CE-027-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-094",
+   "label": "데이터베이스 프로그램을 활용하여 부서의 요청사항에 맞게 작성한 문서를 요구자에게 제공할 수 있다.",
+   "type": "criterion",
+   "code": "3.3",
+   "owl_class": {
+    "id": "Scope-PC-094",
+    "label": "3.3 데이터베이스 프로그램을 활용하여 부서의 요청사항에 맞게 작성한 문서를 요구자에게 제공할 수 있다.",
+    "parent": "Scope-CE-027-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-095",
+   "label": "프레젠테이션 프로그램을 활용하여 다양한 디자인을 적용한 문서를 작성할 수 있다.",
+   "type": "criterion",
+   "code": "4.1",
+   "owl_class": {
+    "id": "Scope-PC-095",
+    "label": "4.1 프레젠테이션 프로그램을 활용하여 다양한 디자인을 적용한 문서를 작성할 수 있다.",
+    "parent": "Scope-CE-028-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-096",
+   "label": "프레젠테이션 프로그램을 활용하여 부서의 요청사항에 맞게 문서를 작성할 수 있다.",
+   "type": "criterion",
+   "code": "4.2",
+   "owl_class": {
+    "id": "Scope-PC-096",
+    "label": "4.2 프레젠테이션 프로그램을 활용하여 부서의 요청사항에 맞게 문서를 작성할 수 있다.",
+    "parent": "Scope-CE-028-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-097",
+   "label": "프레젠테이션 프로그램을 활용하여 부서의 요청사항에 맞게 작성한 문서를 요구자에게 제공할 수 있다.",
+   "type": "criterion",
+   "code": "4.3",
+   "owl_class": {
+    "id": "Scope-PC-097",
+    "label": "4.3 프레젠테이션 프로그램을 활용하여 부서의 요청사항에 맞게 작성한 문서를 요구자에게 제공할 수 있다.",
+    "parent": "Scope-CE-028-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-098",
+   "label": "전자결재 활용에 필요한 구성요소의 기능을 파악할 수 있다.",
+   "type": "criterion",
+   "code": "1.1",
+   "owl_class": {
+    "id": "Scope-PC-098",
+    "label": "1.1 전자결재 활용에 필요한 구성요소의 기능을 파악할 수 있다.",
+    "parent": "Scope-CE-029-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-099",
+   "label": "전자결재 기안문 편집기를 이용하여 규정에 맞게 작성할 수 있다.",
+   "type": "criterion",
+   "code": "1.2",
+   "owl_class": {
+    "id": "Scope-PC-099",
+    "label": "1.2 전자결재 기안문 편집기를 이용하여 규정에 맞게 작성할 수 있다.",
+    "parent": "Scope-CE-029-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-100",
+   "label": "위임 전결 규정에 따른 기안 및 승인 처리를 할 수 있다.",
+   "type": "criterion",
+   "code": "1.3",
+   "owl_class": {
+    "id": "Scope-PC-100",
+    "label": "1.3 위임 전결 규정에 따른 기안 및 승인 처리를 할 수 있다.",
+    "parent": "Scope-CE-029-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-101",
+   "label": "전자결재를 통하여 접수·발송 및 공람 업무를 진행할 수 있다.",
+   "type": "criterion",
+   "code": "1.4",
+   "owl_class": {
+    "id": "Scope-PC-101",
+    "label": "1.4 전자결재를 통하여 접수·발송 및 공람 업무를 진행할 수 있다.",
+    "parent": "Scope-CE-029-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-102",
+   "label": "의사소통에 필요한 협업기능의 구성요소를 파악할 수 있다.",
+   "type": "criterion",
+   "code": "2.1",
+   "owl_class": {
+    "id": "Scope-PC-102",
+    "label": "2.1 의사소통에 필요한 협업기능의 구성요소를 파악할 수 있다.",
+    "parent": "Scope-CE-030-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-103",
+   "label": "업무에 적합한 협업기능 요소를 선택할 수 있다.",
+   "type": "criterion",
+   "code": "2.2",
+   "owl_class": {
+    "id": "Scope-PC-103",
+    "label": "2.2 업무에 적합한 협업기능 요소를 선택할 수 있다.",
+    "parent": "Scope-CE-030-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-104",
+   "label": "게시판, 메일, 일정관리, 쪽지 등의 기능을 활용할 수 있다.",
+   "type": "criterion",
+   "code": "2.3",
+   "owl_class": {
+    "id": "Scope-PC-104",
+    "label": "2.3 게시판, 메일, 일정관리, 쪽지 등의 기능을 활용할 수 있다.",
+    "parent": "Scope-CE-030-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-105",
+   "label": "부가기능 활용에 필요한 구성요소의 기능을 파악할 수 있다.",
+   "type": "criterion",
+   "code": "3.1",
+   "owl_class": {
+    "id": "Scope-PC-105",
+    "label": "3.1 부가기능 활용에 필요한 구성요소의 기능을 파악할 수 있다.",
+    "parent": "Scope-CE-031-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-106",
+   "label": "조직 내 시설물, 물품 등 자원관리 기능을 활용할 수 있다.",
+   "type": "criterion",
+   "code": "3.2",
+   "owl_class": {
+    "id": "Scope-PC-106",
+    "label": "3.2 조직 내 시설물, 물품 등 자원관리 기능을 활용할 수 있다.",
+    "parent": "Scope-CE-031-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-107",
+   "label": "출퇴근, 휴가, 출장 등 근태관리 기능을 활용할 수 있다.",
+   "type": "criterion",
+   "code": "3.3",
+   "owl_class": {
+    "id": "Scope-PC-107",
+    "label": "3.3 출퇴근, 휴가, 출장 등 근태관리 기능을 활용할 수 있다.",
+    "parent": "Scope-CE-031-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-108",
+   "label": "경영정보시각화가 필요한 과제를 발굴할 수 있다.",
+   "type": "criterion",
+   "code": "1.1",
+   "owl_class": {
+    "id": "Scope-PC-108",
+    "label": "1.1 경영정보시각화가 필요한 과제를 발굴할 수 있다.",
+    "parent": "Scope-CE-032-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-109",
+   "label": "경영정보시각화 과제의 요구사항을 분석할 수 있다.",
+   "type": "criterion",
+   "code": "1.2",
+   "owl_class": {
+    "id": "Scope-PC-109",
+    "label": "1.2 경영정보시각화 과제의 요구사항을 분석할 수 있다.",
+    "parent": "Scope-CE-032-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-110",
+   "label": "구체적인 경영정보시각화 목표를 수립할 수 있다.",
+   "type": "criterion",
+   "code": "1.3",
+   "owl_class": {
+    "id": "Scope-PC-110",
+    "label": "1.3 구체적인 경영정보시각화 목표를 수립할 수 있다.",
+    "parent": "Scope-CE-032-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-111",
+   "label": "과제에 적합한 데이터를 식별하여 선정할 수 있다.",
+   "type": "criterion",
+   "code": "2.1",
+   "owl_class": {
+    "id": "Scope-PC-111",
+    "label": "2.1 과제에 적합한 데이터를 식별하여 선정할 수 있다.",
+    "parent": "Scope-CE-033-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-112",
+   "label": "시각화에 적합하게 데이터를 정제할 수 있다.",
+   "type": "criterion",
+   "code": "2.2",
+   "owl_class": {
+    "id": "Scope-PC-112",
+    "label": "2.2 시각화에 적합하게 데이터를 정제할 수 있다.",
+    "parent": "Scope-CE-033-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-113",
+   "label": "시각화에 적합하게 데이터를 변환할 수 있다.",
+   "type": "criterion",
+   "code": "2.3",
+   "owl_class": {
+    "id": "Scope-PC-113",
+    "label": "2.3 시각화에 적합하게 데이터를 변환할 수 있다.",
+    "parent": "Scope-CE-033-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-114",
+   "label": "시각화에 적합하게 데이터를 분리할 수 있다.",
+   "type": "criterion",
+   "code": "2.4",
+   "owl_class": {
+    "id": "Scope-PC-114",
+    "label": "2.4 시각화에 적합하게 데이터를 분리할 수 있다.",
+    "parent": "Scope-CE-033-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-115",
+   "label": "시각화에 적합하게 데이터를 결합할 수 있다.",
+   "type": "criterion",
+   "code": "2.5",
+   "owl_class": {
+    "id": "Scope-PC-115",
+    "label": "2.5 시각화에 적합하게 데이터를 결합할 수 있다.",
+    "parent": "Scope-CE-033-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-116",
+   "label": "경영정보시각화 목적에 따라 스토리보드 및 레이아웃을 구성할 수 있다.",
+   "type": "criterion",
+   "code": "3.1",
+   "owl_class": {
+    "id": "Scope-PC-116",
+    "label": "3.1 경영정보시각화 목적에 따라 스토리보드 및 레이아웃을 구성할 수 있다.",
+    "parent": "Scope-CE-034-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-117",
+   "label": "경영정보시각화 과제 및 데이터 특성에 따라 시각화요소에 대해 전체적으로 디자인할 수 있다.",
+   "type": "criterion",
+   "code": "3.2",
+   "owl_class": {
+    "id": "Scope-PC-117",
+    "label": "3.2 경영정보시각화 과제 및 데이터 특성에 따라 시각화요소에 대해 전체적으로 디자인할 수 있다.",
+    "parent": "Scope-CE-034-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-118",
+   "label": "작성한 시각화 도표를 검증할 수 있다.",
+   "type": "criterion",
+   "code": "3.3",
+   "owl_class": {
+    "id": "Scope-PC-118",
+    "label": "3.3 작성한 시각화 도표를 검증할 수 있다.",
+    "parent": "Scope-CE-034-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-119",
+   "label": "작성된 시각화 결과를 필요부서에 전달할 수 있다.",
+   "type": "criterion",
+   "code": "4.1",
+   "owl_class": {
+    "id": "Scope-PC-119",
+    "label": "4.1 작성된 시각화 결과를 필요부서에 전달할 수 있다.",
+    "parent": "Scope-CE-035-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-120",
+   "label": "작성된 시각화 결과를 필요부서에 설명할 수 있다.",
+   "type": "criterion",
+   "code": "4.2",
+   "owl_class": {
+    "id": "Scope-PC-120",
+    "label": "4.2 작성된 시각화 결과를 필요부서에 설명할 수 있다.",
+    "parent": "Scope-CE-035-hasCriterion"
+   }
+  },
+  {
+   "id": "PC-121",
+   "label": "피드백과 정보 변화에 따라 시각화요소를 개선할 수 있다.",
+   "type": "criterion",
+   "code": "4.3",
+   "owl_class": {
+    "id": "Scope-PC-121",
+    "label": "4.3 피드백과 정보 변화에 따라 시각화요소를 개선할 수 있다.",
+    "parent": "Scope-CE-035-hasCriterion"
+   }
+  },
+  {
+   "id": "KSA-001",
+   "label": "부서의 업무 분장 내용",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-001",
+    "label": "부서의 업무 분장 내용",
+    "parent": "Scope-CE-001-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-002",
+   "label": "문서 작성 절차",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-002",
+    "label": "문서 작성 절차",
+    "parent": "Scope-CE-001-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-003",
+   "label": "회사 내부 업무 처리 절차",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-003",
+    "label": "회사 내부 업무 처리 절차",
+    "parent": "Scope-CE-001-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-004",
+   "label": "문서의 양식과 유형",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-004",
+    "label": "문서의 양식과 유형",
+    "parent": "Scope-CE-001-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-005",
+   "label": "요구사항 분석 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-005",
+    "label": "요구사항 분석 능력",
+    "parent": "Scope-CE-001-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-006",
+   "label": "일정 계획 수립 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-006",
+    "label": "일정 계획 수립 능력",
+    "parent": "Scope-CE-001-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-007",
+   "label": "일정 관리 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-007",
+    "label": "일정 관리 능력",
+    "parent": "Scope-CE-001-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-008",
+   "label": "명확하게 표현할 수 있는 디자인 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-008",
+    "label": "명확하게 표현할 수 있는 디자인 능력",
+    "parent": "Scope-CE-001-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-009",
+   "label": "일정 계획을 준수하려는 자세",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-009",
+    "label": "일정 계획을 준수하려는 자세",
+    "parent": "Scope-CE-001-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-010",
+   "label": "문서 작성 계획을 위한 성실한 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-010",
+    "label": "문서 작성 계획을 위한 성실한 태도",
+    "parent": "Scope-CE-001-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-011",
+   "label": "매체의 특성",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-011",
+    "label": "매체의 특성",
+    "parent": "Scope-CE-002-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-012",
+   "label": "정보를 비교·조사할 수 있는 기술적 지식",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-012",
+    "label": "정보를 비교·조사할 수 있는 기술적 지식",
+    "parent": "Scope-CE-002-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-013",
+   "label": "문서의 체계",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-013",
+    "label": "문서의 체계",
+    "parent": "Scope-CE-002-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-014",
+   "label": "자료 검색 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-014",
+    "label": "자료 검색 능력",
+    "parent": "Scope-CE-002-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-015",
+   "label": "매체 선정 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-015",
+    "label": "매체 선정 능력",
+    "parent": "Scope-CE-002-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-016",
+   "label": "매체 활용 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-016",
+    "label": "매체 활용 능력",
+    "parent": "Scope-CE-002-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-017",
+   "label": "주의 깊은 관찰력",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-017",
+    "label": "주의 깊은 관찰력",
+    "parent": "Scope-CE-002-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-018",
+   "label": "적극적으로 정보를 수용하려는 의지",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-018",
+    "label": "적극적으로 정보를 수용하려는 의지",
+    "parent": "Scope-CE-002-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-019",
+   "label": "꼼꼼함",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-019",
+    "label": "꼼꼼함",
+    "parent": "Scope-CE-002-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-020",
+   "label": "정확한 자료 조사를 위한 세심한 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-020",
+    "label": "정확한 자료 조사를 위한 세심한 태도",
+    "parent": "Scope-CE-002-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-021",
+   "label": "자료 분류를 위한 기준 개발 지식",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-021",
+    "label": "자료 분류를 위한 기준 개발 지식",
+    "parent": "Scope-CE-003-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-022",
+   "label": "자료 정리 분류",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-022",
+    "label": "자료 정리 분류",
+    "parent": "Scope-CE-003-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-023",
+   "label": "문서 작성의 목적",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-023",
+    "label": "문서 작성의 목적",
+    "parent": "Scope-CE-003-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-024",
+   "label": "업무용 프로그램의 특성",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-024",
+    "label": "업무용 프로그램의 특성",
+    "parent": "Scope-CE-003-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-025",
+   "label": "문서의 체계",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-025",
+    "label": "문서의 체계",
+    "parent": "Scope-CE-003-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-026",
+   "label": "업무용 프로그램 활용 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-026",
+    "label": "업무용 프로그램 활용 능력",
+    "parent": "Scope-CE-003-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-027",
+   "label": "분류된 자료의 시사점 도출 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-027",
+    "label": "분류된 자료의 시사점 도출 능력",
+    "parent": "Scope-CE-003-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-028",
+   "label": "자료 검색 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-028",
+    "label": "자료 검색 능력",
+    "parent": "Scope-CE-003-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-029",
+   "label": "세밀하게 자료를 분석하려는 노력",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-029",
+    "label": "세밀하게 자료를 분석하려는 노력",
+    "parent": "Scope-CE-003-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-030",
+   "label": "자료의 객관성을 유지하려는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-030",
+    "label": "자료의 객관성을 유지하려는 태도",
+    "parent": "Scope-CE-003-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-031",
+   "label": "주의 깊은 관찰력",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-031",
+    "label": "주의 깊은 관찰력",
+    "parent": "Scope-CE-003-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-032",
+   "label": "문서 작성 규칙",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-032",
+    "label": "문서 작성 규칙",
+    "parent": "Scope-CE-004-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-033",
+   "label": "문서 유형의 특성",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-033",
+    "label": "문서 유형의 특성",
+    "parent": "Scope-CE-004-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-034",
+   "label": "업무용 프로그램의 특성",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-034",
+    "label": "업무용 프로그램의 특성",
+    "parent": "Scope-CE-004-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-035",
+   "label": "보고 절차",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-035",
+    "label": "보고 절차",
+    "parent": "Scope-CE-004-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-036",
+   "label": "업무용 프로그램 활용 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-036",
+    "label": "업무용 프로그램 활용 능력",
+    "parent": "Scope-CE-004-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-037",
+   "label": "수정된 내용을 신속하게 반영하는 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-037",
+    "label": "수정된 내용을 신속하게 반영하는 능력",
+    "parent": "Scope-CE-004-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-038",
+   "label": "문서 편집 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-038",
+    "label": "문서 편집 능력",
+    "parent": "Scope-CE-004-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-039",
+   "label": "요청내용의 반영을 위한 노력",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-039",
+    "label": "요청내용의 반영을 위한 노력",
+    "parent": "Scope-CE-004-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-040",
+   "label": "문서 보고 일정 계획을 준수하려는 노력",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-040",
+    "label": "문서 보고 일정 계획을 준수하려는 노력",
+    "parent": "Scope-CE-004-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-041",
+   "label": "문서 관리 규정",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-041",
+    "label": "문서 관리 규정",
+    "parent": "Scope-CE-005-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-042",
+   "label": "업무 처리 규정",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-042",
+    "label": "업무 처리 규정",
+    "parent": "Scope-CE-005-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-043",
+   "label": "문서 대장 관리 규정",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-043",
+    "label": "문서 대장 관리 규정",
+    "parent": "Scope-CE-005-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-044",
+   "label": "조직도 이해",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-044",
+    "label": "조직도 이해",
+    "parent": "Scope-CE-005-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-045",
+   "label": "문서 분류 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-045",
+    "label": "문서 분류 능력",
+    "parent": "Scope-CE-005-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-046",
+   "label": "문서 대장 기록 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-046",
+    "label": "문서 대장 기록 능력",
+    "parent": "Scope-CE-005-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-047",
+   "label": "문서 배포 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-047",
+    "label": "문서 배포 능력",
+    "parent": "Scope-CE-005-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-048",
+   "label": "주의 깊은 관찰력",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-048",
+    "label": "주의 깊은 관찰력",
+    "parent": "Scope-CE-005-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-049",
+   "label": "업무 규정을 준수하려는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-049",
+    "label": "업무 규정을 준수하려는 태도",
+    "parent": "Scope-CE-005-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-050",
+   "label": "문서 관리 규정",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-050",
+    "label": "문서 관리 규정",
+    "parent": "Scope-CE-006-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-051",
+   "label": "보안 규정",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-051",
+    "label": "보안 규정",
+    "parent": "Scope-CE-006-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-052",
+   "label": "문서 분류 방법",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-052",
+    "label": "문서 분류 방법",
+    "parent": "Scope-CE-006-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-053",
+   "label": "문서 분류 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-053",
+    "label": "문서 분류 능력",
+    "parent": "Scope-CE-006-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-054",
+   "label": "문서 편철 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-054",
+    "label": "문서 편철 능력",
+    "parent": "Scope-CE-006-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-055",
+   "label": "문서 정리 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-055",
+    "label": "문서 정리 능력",
+    "parent": "Scope-CE-006-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-056",
+   "label": "업무 규정을 준수하려는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-056",
+    "label": "업무 규정을 준수하려는 태도",
+    "parent": "Scope-CE-006-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-057",
+   "label": "구성원을 배려하는 자세",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-057",
+    "label": "구성원을 배려하는 자세",
+    "parent": "Scope-CE-006-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-058",
+   "label": "문서 관리 규정",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-058",
+    "label": "문서 관리 규정",
+    "parent": "Scope-CE-007-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-059",
+   "label": "문서 대장 관리 규정",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-059",
+    "label": "문서 대장 관리 규정",
+    "parent": "Scope-CE-007-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-060",
+   "label": "문서 폐기 규정",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-060",
+    "label": "문서 폐기 규정",
+    "parent": "Scope-CE-007-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-061",
+   "label": "보안 규정",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-061",
+    "label": "보안 규정",
+    "parent": "Scope-CE-007-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-062",
+   "label": "전자문서시스템 사용자 매뉴얼",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-062",
+    "label": "전자문서시스템 사용자 매뉴얼",
+    "parent": "Scope-CE-007-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-063",
+   "label": "로그파일 관리 매뉴얼",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-063",
+    "label": "로그파일 관리 매뉴얼",
+    "parent": "Scope-CE-007-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-064",
+   "label": "서류함 정리 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-064",
+    "label": "서류함 정리 능력",
+    "parent": "Scope-CE-007-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-065",
+   "label": "문서 편철 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-065",
+    "label": "문서 편철 능력",
+    "parent": "Scope-CE-007-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-066",
+   "label": "문서 분류 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-066",
+    "label": "문서 분류 능력",
+    "parent": "Scope-CE-007-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-067",
+   "label": "문서 폐기 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-067",
+    "label": "문서 폐기 능력",
+    "parent": "Scope-CE-007-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-068",
+   "label": "전자문서시스템 활용 기술",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-068",
+    "label": "전자문서시스템 활용 기술",
+    "parent": "Scope-CE-007-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-069",
+   "label": "주의 깊은 관찰력",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-069",
+    "label": "주의 깊은 관찰력",
+    "parent": "Scope-CE-007-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-070",
+   "label": "문서 보안 규정을 준수하려는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-070",
+    "label": "문서 보안 규정을 준수하려는 태도",
+    "parent": "Scope-CE-007-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-071",
+   "label": "부서의 업무 분장",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-071",
+    "label": "부서의 업무 분장",
+    "parent": "Scope-CE-008-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-072",
+   "label": "다양한 자료 수집 도구의 특성",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-072",
+    "label": "다양한 자료 수집 도구의 특성",
+    "parent": "Scope-CE-008-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-073",
+   "label": "자료의 분류 기준",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-073",
+    "label": "자료의 분류 기준",
+    "parent": "Scope-CE-008-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-074",
+   "label": "자료 수집 저장 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-074",
+    "label": "자료 수집 저장 능력",
+    "parent": "Scope-CE-008-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-075",
+   "label": "자료 수집 도구 활용 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-075",
+    "label": "자료 수집 도구 활용 능력",
+    "parent": "Scope-CE-008-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-076",
+   "label": "데이터베이스 관리 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-076",
+    "label": "데이터베이스 관리 능력",
+    "parent": "Scope-CE-008-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-077",
+   "label": "데이터웨어 하우스 활용 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-077",
+    "label": "데이터웨어 하우스 활용 능력",
+    "parent": "Scope-CE-008-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-078",
+   "label": "업무 특성을 파악하는 자세",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-078",
+    "label": "업무 특성을 파악하는 자세",
+    "parent": "Scope-CE-008-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-079",
+   "label": "자료 수집에 필요한 도구의 특성을 이해하려는 노력",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-079",
+    "label": "자료 수집에 필요한 도구의 특성을 이해하려는 노력",
+    "parent": "Scope-CE-008-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-080",
+   "label": "자료의 중요성을 인식하려는 노력",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-080",
+    "label": "자료의 중요성을 인식하려는 노력",
+    "parent": "Scope-CE-008-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-081",
+   "label": "부서의 업무 분장",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-081",
+    "label": "부서의 업무 분장",
+    "parent": "Scope-CE-009-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-082",
+   "label": "자료의 특성",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-082",
+    "label": "자료의 특성",
+    "parent": "Scope-CE-009-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-083",
+   "label": "자료 분석 기법",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-083",
+    "label": "자료 분석 기법",
+    "parent": "Scope-CE-009-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-084",
+   "label": "자료 분석 도구 활용 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-084",
+    "label": "자료 분석 도구 활용 능력",
+    "parent": "Scope-CE-009-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-085",
+   "label": "데이터마이닝 활용 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-085",
+    "label": "데이터마이닝 활용 능력",
+    "parent": "Scope-CE-009-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-086",
+   "label": "클라우딩 활용 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-086",
+    "label": "클라우딩 활용 능력",
+    "parent": "Scope-CE-009-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-087",
+   "label": "데이터 분석 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-087",
+    "label": "데이터 분석 능력",
+    "parent": "Scope-CE-009-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-088",
+   "label": "부서의 업무 분장을 파악하려는 노력",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-088",
+    "label": "부서의 업무 분장을 파악하려는 노력",
+    "parent": "Scope-CE-009-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-089",
+   "label": "자료의 특성을 이해하려는 노력",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-089",
+    "label": "자료의 특성을 이해하려는 노력",
+    "parent": "Scope-CE-009-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-090",
+   "label": "자료 분석 기술을 습득하려는 노력",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-090",
+    "label": "자료 분석 기술을 습득하려는 노력",
+    "parent": "Scope-CE-009-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-091",
+   "label": "정확하게 자료를 관리하려는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-091",
+    "label": "정확하게 자료를 관리하려는 태도",
+    "parent": "Scope-CE-009-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-092",
+   "label": "부서의 업무 분장",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-092",
+    "label": "부서의 업무 분장",
+    "parent": "Scope-CE-010-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-093",
+   "label": "자료 관리 방법",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-093",
+    "label": "자료 관리 방법",
+    "parent": "Scope-CE-010-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-094",
+   "label": "분석·가공된 자료의 특성",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-094",
+    "label": "분석·가공된 자료의 특성",
+    "parent": "Scope-CE-010-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-095",
+   "label": "분석·가공된 자료의 활용 범위",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-095",
+    "label": "분석·가공된 자료의 활용 범위",
+    "parent": "Scope-CE-010-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-096",
+   "label": "자료 활용 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-096",
+    "label": "자료 활용 능력",
+    "parent": "Scope-CE-010-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-097",
+   "label": "자료 전달 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-097",
+    "label": "자료 전달 능력",
+    "parent": "Scope-CE-010-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-098",
+   "label": "자료 관리 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-098",
+    "label": "자료 관리 능력",
+    "parent": "Scope-CE-010-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-099",
+   "label": "부서의 업무 분장을 파악하려는 노력",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-099",
+    "label": "부서의 업무 분장을 파악하려는 노력",
+    "parent": "Scope-CE-010-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-100",
+   "label": "자료의 특성을 이해하려는 노력",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-100",
+    "label": "자료의 특성을 이해하려는 노력",
+    "parent": "Scope-CE-010-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-101",
+   "label": "자료를 업무에 활용하려는 자세",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-101",
+    "label": "자료를 업무에 활용하려는 자세",
+    "parent": "Scope-CE-010-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-102",
+   "label": "보안 규정",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-102",
+    "label": "보안 규정",
+    "parent": "Scope-CE-011-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-103",
+   "label": "개인정보보호법",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-103",
+    "label": "개인정보보호법",
+    "parent": "Scope-CE-011-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-104",
+   "label": "자료 보안 처리 기법",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-104",
+    "label": "자료 보안 처리 기법",
+    "parent": "Scope-CE-011-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-105",
+   "label": "자료 보안 처리 기법 활용 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-105",
+    "label": "자료 보안 처리 기법 활용 능력",
+    "parent": "Scope-CE-011-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-106",
+   "label": "개인정보 보호기술",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-106",
+    "label": "개인정보 보호기술",
+    "parent": "Scope-CE-011-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-107",
+   "label": "보안관리 매뉴얼 활용 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-107",
+    "label": "보안관리 매뉴얼 활용 능력",
+    "parent": "Scope-CE-011-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-108",
+   "label": "문제 상황 발생 시 대처 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-108",
+    "label": "문제 상황 발생 시 대처 능력",
+    "parent": "Scope-CE-011-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-109",
+   "label": "부서의 업무 분장을 파악하려는 노력",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-109",
+    "label": "부서의 업무 분장을 파악하려는 노력",
+    "parent": "Scope-CE-011-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-110",
+   "label": "자료의 특성을 이해하려는 노력",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-110",
+    "label": "자료의 특성을 이해하려는 노력",
+    "parent": "Scope-CE-011-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-111",
+   "label": "세심한 주의력",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-111",
+    "label": "세심한 주의력",
+    "parent": "Scope-CE-011-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-112",
+   "label": "회의 유형·운영 방법",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-112",
+    "label": "회의 유형·운영 방법",
+    "parent": "Scope-CE-012-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-113",
+   "label": "회의에 사용되는 물품과 장비 운영 매뉴얼",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-113",
+    "label": "회의에 사용되는 물품과 장비 운영 매뉴얼",
+    "parent": "Scope-CE-012-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-114",
+   "label": "회의 안내 방법",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-114",
+    "label": "회의 안내 방법",
+    "parent": "Scope-CE-012-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-115",
+   "label": "회의실 배치도",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-115",
+    "label": "회의실 배치도",
+    "parent": "Scope-CE-012-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-116",
+   "label": "회의 장소 파악 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-116",
+    "label": "회의 장소 파악 능력",
+    "parent": "Scope-CE-012-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-117",
+   "label": "회의 운영 계획 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-117",
+    "label": "회의 운영 계획 능력",
+    "parent": "Scope-CE-012-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-118",
+   "label": "회의 안내 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-118",
+    "label": "회의 안내 능력",
+    "parent": "Scope-CE-012-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-119",
+   "label": "회의에 사용되는 물품과 장비 활용 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-119",
+    "label": "회의에 사용되는 물품과 장비 활용 능력",
+    "parent": "Scope-CE-012-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-120",
+   "label": "회의 목적을 파악하려는 자세",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-120",
+    "label": "회의 목적을 파악하려는 자세",
+    "parent": "Scope-CE-012-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-121",
+   "label": "회의 참석자와의 원활한 커뮤니케이션을 하려는 노력",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-121",
+    "label": "회의 참석자와의 원활한 커뮤니케이션을 하려는 노력",
+    "parent": "Scope-CE-012-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-122",
+   "label": "회의 진행에 필요한 자료 종류",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-122",
+    "label": "회의 진행에 필요한 자료 종류",
+    "parent": "Scope-CE-013-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-123",
+   "label": "회의 운영 규정",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-123",
+    "label": "회의 운영 규정",
+    "parent": "Scope-CE-013-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-124",
+   "label": "회의 운영 방법",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-124",
+    "label": "회의 운영 방법",
+    "parent": "Scope-CE-013-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-125",
+   "label": "문서 관리 규정",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-125",
+    "label": "문서 관리 규정",
+    "parent": "Scope-CE-013-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-126",
+   "label": "회의 참석자 확인 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-126",
+    "label": "회의 참석자 확인 능력",
+    "parent": "Scope-CE-013-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-127",
+   "label": "회의 주최자에게 보고하는 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-127",
+    "label": "회의 주최자에게 보고하는 능력",
+    "parent": "Scope-CE-013-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-128",
+   "label": "회의 근거 자료 확보 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-128",
+    "label": "회의 근거 자료 확보 능력",
+    "parent": "Scope-CE-013-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-129",
+   "label": "추가 요청사항 대처 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-129",
+    "label": "추가 요청사항 대처 능력",
+    "parent": "Scope-CE-013-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-130",
+   "label": "회의 운영 근거 자료를 사실에 근거하여 작성하려는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-130",
+    "label": "회의 운영 근거 자료를 사실에 근거하여 작성하려는 태도",
+    "parent": "Scope-CE-013-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-131",
+   "label": "회의 참석자의 요청을 적극적으로 수용하려는 자세",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-131",
+    "label": "회의 참석자의 요청을 적극적으로 수용하려는 자세",
+    "parent": "Scope-CE-013-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-132",
+   "label": "회의 상황에 발생하는 문제를 적극적으로 해결하려는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-132",
+    "label": "회의 상황에 발생하는 문제를 적극적으로 해결하려는 태도",
+    "parent": "Scope-CE-013-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-133",
+   "label": "회의 보고서 작성 지침",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-133",
+    "label": "회의 보고서 작성 지침",
+    "parent": "Scope-CE-014-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-134",
+   "label": "회의 물품과 장비 종류",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-134",
+    "label": "회의 물품과 장비 종류",
+    "parent": "Scope-CE-014-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-135",
+   "label": "회의 운영 규정",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-135",
+    "label": "회의 운영 규정",
+    "parent": "Scope-CE-014-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-136",
+   "label": "문서 관리 규정",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-136",
+    "label": "문서 관리 규정",
+    "parent": "Scope-CE-014-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-137",
+   "label": "회의 보고서 작성 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-137",
+    "label": "회의 보고서 작성 능력",
+    "parent": "Scope-CE-014-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-138",
+   "label": "사무기기 활용 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-138",
+    "label": "사무기기 활용 능력",
+    "parent": "Scope-CE-014-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-139",
+   "label": "자료 보존 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-139",
+    "label": "자료 보존 능력",
+    "parent": "Scope-CE-014-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-140",
+   "label": "물품을 절약하려는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-140",
+    "label": "물품을 절약하려는 태도",
+    "parent": "Scope-CE-014-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-141",
+   "label": "회의 보고서 작성 시 객관성을 유지하는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-141",
+    "label": "회의 보고서 작성 시 객관성을 유지하는 태도",
+    "parent": "Scope-CE-014-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-142",
+   "label": "회의 진행에 따른 근거 자료 종류",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-142",
+    "label": "회의 진행에 따른 근거 자료 종류",
+    "parent": "Scope-CE-015-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-143",
+   "label": "원격통신회의 운영 규정",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-143",
+    "label": "원격통신회의 운영 규정",
+    "parent": "Scope-CE-015-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-144",
+   "label": "원격통신 프로그램 매뉴얼",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-144",
+    "label": "원격통신 프로그램 매뉴얼",
+    "parent": "Scope-CE-015-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-145",
+   "label": "회의 참석자 확인 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-145",
+    "label": "회의 참석자 확인 능력",
+    "parent": "Scope-CE-015-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-146",
+   "label": "회의 주최자에게 보고하는 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-146",
+    "label": "회의 주최자에게 보고하는 능력",
+    "parent": "Scope-CE-015-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-147",
+   "label": "회의 근거 자료 확보 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-147",
+    "label": "회의 근거 자료 확보 능력",
+    "parent": "Scope-CE-015-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-148",
+   "label": "추가 요청사항 대처 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-148",
+    "label": "추가 요청사항 대처 능력",
+    "parent": "Scope-CE-015-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-149",
+   "label": "자료 보존 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-149",
+    "label": "자료 보존 능력",
+    "parent": "Scope-CE-015-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-150",
+   "label": "원격통신 프로그램 장애 처리 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-150",
+    "label": "원격통신 프로그램 장애 처리 능력",
+    "parent": "Scope-CE-015-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-151",
+   "label": "회의 운영 근거 자료를 사실에 근거하여 작성하려는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-151",
+    "label": "회의 운영 근거 자료를 사실에 근거하여 작성하려는 태도",
+    "parent": "Scope-CE-015-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-152",
+   "label": "회의 참석자의 요청을 적극적으로 수용하려는 자세",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-152",
+    "label": "회의 참석자의 요청을 적극적으로 수용하려는 자세",
+    "parent": "Scope-CE-015-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-153",
+   "label": "회의 진행 상황에서 발생하는 문제를 적극적으로 해결하려는 자세",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-153",
+    "label": "회의 진행 상황에서 발생하는 문제를 적극적으로 해결하려는 자세",
+    "parent": "Scope-CE-015-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-154",
+   "label": "직제 규정",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-154",
+    "label": "직제 규정",
+    "parent": "Scope-CE-016-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-155",
+   "label": "부서 업무 분장 내용",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-155",
+    "label": "부서 업무 분장 내용",
+    "parent": "Scope-CE-016-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-156",
+   "label": "사내 연락망 사용 요령",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-156",
+    "label": "사내 연락망 사용 요령",
+    "parent": "Scope-CE-016-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-157",
+   "label": "온ㆍ오프라인 업무 접수 요령",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-157",
+    "label": "온ㆍ오프라인 업무 접수 요령",
+    "parent": "Scope-CE-016-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-158",
+   "label": "사무기기 활용 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-158",
+    "label": "사무기기 활용 능력",
+    "parent": "Scope-CE-016-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-159",
+   "label": "업무 파악 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-159",
+    "label": "업무 파악 능력",
+    "parent": "Scope-CE-016-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-160",
+   "label": "그룹웨어 사용 기술",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-160",
+    "label": "그룹웨어 사용 기술",
+    "parent": "Scope-CE-016-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-161",
+   "label": "업무에 협조하려는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-161",
+    "label": "업무에 협조하려는 태도",
+    "parent": "Scope-CE-016-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-162",
+   "label": "정확하게 업무를 처리하려는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-162",
+    "label": "정확하게 업무를 처리하려는 태도",
+    "parent": "Scope-CE-016-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-163",
+   "label": "부서원과의 팀워크를 지향하려는 노력",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-163",
+    "label": "부서원과의 팀워크를 지향하려는 노력",
+    "parent": "Scope-CE-016-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-164",
+   "label": "직제 규정",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-164",
+    "label": "직제 규정",
+    "parent": "Scope-CE-017-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-165",
+   "label": "업무 담당자 현황",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-165",
+    "label": "업무 담당자 현황",
+    "parent": "Scope-CE-017-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-166",
+   "label": "업무 전달 프로세스",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-166",
+    "label": "업무 전달 프로세스",
+    "parent": "Scope-CE-017-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-167",
+   "label": "온·오프라인 업무 회신 요령",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-167",
+    "label": "온·오프라인 업무 회신 요령",
+    "parent": "Scope-CE-017-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-168",
+   "label": "온·오프라인 업무 내용 공지 요령",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-168",
+    "label": "온·오프라인 업무 내용 공지 요령",
+    "parent": "Scope-CE-017-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-169",
+   "label": "공지 문서 종류와 기준",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-169",
+    "label": "공지 문서 종류와 기준",
+    "parent": "Scope-CE-017-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-170",
+   "label": "업무 처리 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-170",
+    "label": "업무 처리 능력",
+    "parent": "Scope-CE-017-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-171",
+   "label": "업무 결과 확인 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-171",
+    "label": "업무 결과 확인 능력",
+    "parent": "Scope-CE-017-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-172",
+   "label": "사무기기 활용 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-172",
+    "label": "사무기기 활용 능력",
+    "parent": "Scope-CE-017-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-173",
+   "label": "그룹웨어 사용 기술",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-173",
+    "label": "그룹웨어 사용 기술",
+    "parent": "Scope-CE-017-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-174",
+   "label": "구성원을 지원하려는 의지",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-174",
+    "label": "구성원을 지원하려는 의지",
+    "parent": "Scope-CE-017-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-175",
+   "label": "정확하게 업무를 처리하려는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-175",
+    "label": "정확하게 업무를 처리하려는 태도",
+    "parent": "Scope-CE-017-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-176",
+   "label": "업무에 협조적인 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-176",
+    "label": "업무에 협조적인 태도",
+    "parent": "Scope-CE-017-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-177",
+   "label": "고객지향 의지",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-177",
+    "label": "고객지향 의지",
+    "parent": "Scope-CE-017-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-178",
+   "label": "부서 내의 업무 프로세스",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-178",
+    "label": "부서 내의 업무 프로세스",
+    "parent": "Scope-CE-018-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-179",
+   "label": "근태, 출장, 교육과 관련된 회사 규정",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-179",
+    "label": "근태, 출장, 교육과 관련된 회사 규정",
+    "parent": "Scope-CE-018-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-180",
+   "label": "사무기기 운용 매뉴얼",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-180",
+    "label": "사무기기 운용 매뉴얼",
+    "parent": "Scope-CE-018-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-181",
+   "label": "업무 규정",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-181",
+    "label": "업무 규정",
+    "parent": "Scope-CE-018-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-182",
+   "label": "의견 조율 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-182",
+    "label": "의견 조율 능력",
+    "parent": "Scope-CE-018-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-183",
+   "label": "그룹웨어 사용 기술",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-183",
+    "label": "그룹웨어 사용 기술",
+    "parent": "Scope-CE-018-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-184",
+   "label": "사무기기 활용 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-184",
+    "label": "사무기기 활용 능력",
+    "parent": "Scope-CE-018-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-185",
+   "label": "미리 계획하고 준비하는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-185",
+    "label": "미리 계획하고 준비하는 태도",
+    "parent": "Scope-CE-018-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-186",
+   "label": "정확하게 정리하는 노력",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-186",
+    "label": "정확하게 정리하는 노력",
+    "parent": "Scope-CE-018-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-187",
+   "label": "구성원들과의 협력적 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-187",
+    "label": "구성원들과의 협력적 태도",
+    "parent": "Scope-CE-018-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-188",
+   "label": "객관적인 자세로 일정을 조정하려는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-188",
+    "label": "객관적인 자세로 일정을 조정하려는 태도",
+    "parent": "Scope-CE-018-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-189",
+   "label": "정해진 일정을 신속히 공유하려는 자세",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-189",
+    "label": "정해진 일정을 신속히 공유하려는 자세",
+    "parent": "Scope-CE-018-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-190",
+   "label": "회계 규정",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-190",
+    "label": "회계 규정",
+    "parent": "Scope-CE-019-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-191",
+   "label": "기본 회계 지식",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-191",
+    "label": "기본 회계 지식",
+    "parent": "Scope-CE-019-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-192",
+   "label": "예산 편성에 관한 지식",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-192",
+    "label": "예산 편성에 관한 지식",
+    "parent": "Scope-CE-019-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-193",
+   "label": "업무 처리 지침",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-193",
+    "label": "업무 처리 지침",
+    "parent": "Scope-CE-019-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-194",
+   "label": "경비 처리 지침",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-194",
+    "label": "경비 처리 지침",
+    "parent": "Scope-CE-019-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-195",
+   "label": "회계시스템 사용 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-195",
+    "label": "회계시스템 사용 능력",
+    "parent": "Scope-CE-019-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-196",
+   "label": "경비내역 파악 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-196",
+    "label": "경비내역 파악 능력",
+    "parent": "Scope-CE-019-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-197",
+   "label": "업무용 프로그램 활용 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-197",
+    "label": "업무용 프로그램 활용 능력",
+    "parent": "Scope-CE-019-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-198",
+   "label": "정확하게 업무를 처리하려는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-198",
+    "label": "정확하게 업무를 처리하려는 태도",
+    "parent": "Scope-CE-019-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-199",
+   "label": "회사 규정을 준수하는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-199",
+    "label": "회사 규정을 준수하는 태도",
+    "parent": "Scope-CE-019-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-200",
+   "label": "사무기기 운용 매뉴얼",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-200",
+    "label": "사무기기 운용 매뉴얼",
+    "parent": "Scope-CE-020-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-201",
+   "label": "사무기기 특성",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-201",
+    "label": "사무기기 특성",
+    "parent": "Scope-CE-020-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-202",
+   "label": "업무용 프로그램의 특성",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-202",
+    "label": "업무용 프로그램의 특성",
+    "parent": "Scope-CE-020-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-203",
+   "label": "사무기기 활용 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-203",
+    "label": "사무기기 활용 능력",
+    "parent": "Scope-CE-020-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-204",
+   "label": "업무용 프로그램 활용 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-204",
+    "label": "업무용 프로그램 활용 능력",
+    "parent": "Scope-CE-020-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-205",
+   "label": "사무기기 기능 세팅 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-205",
+    "label": "사무기기 기능 세팅 능력",
+    "parent": "Scope-CE-020-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-206",
+   "label": "위탁업체 관리 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-206",
+    "label": "위탁업체 관리 능력",
+    "parent": "Scope-CE-020-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-207",
+   "label": "세심하게 관찰하려는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-207",
+    "label": "세심하게 관찰하려는 태도",
+    "parent": "Scope-CE-020-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-208",
+   "label": "문제해결 의지",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-208",
+    "label": "문제해결 의지",
+    "parent": "Scope-CE-020-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-209",
+   "label": "적극적으로 협력하려는 자세",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-209",
+    "label": "적극적으로 협력하려는 자세",
+    "parent": "Scope-CE-020-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-210",
+   "label": "물품의 종류",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-210",
+    "label": "물품의 종류",
+    "parent": "Scope-CE-021-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-211",
+   "label": "비품, 소모품의 용도",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-211",
+    "label": "비품, 소모품의 용도",
+    "parent": "Scope-CE-021-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-212",
+   "label": "입ㆍ출고 수불대장 관리 기준",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-212",
+    "label": "입ㆍ출고 수불대장 관리 기준",
+    "parent": "Scope-CE-021-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-213",
+   "label": "물품 관리 규정",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-213",
+    "label": "물품 관리 규정",
+    "parent": "Scope-CE-021-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-214",
+   "label": "사무 관리 규정",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-214",
+    "label": "사무 관리 규정",
+    "parent": "Scope-CE-021-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-215",
+   "label": "사무물품 구매 기안",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-215",
+    "label": "사무물품 구매 기안",
+    "parent": "Scope-CE-021-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-216",
+   "label": "비품, 소모품의 배치 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-216",
+    "label": "비품, 소모품의 배치 능력",
+    "parent": "Scope-CE-021-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-217",
+   "label": "비품, 소모품 관리의 응용 소프트웨어 작업 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-217",
+    "label": "비품, 소모품 관리의 응용 소프트웨어 작업 능력",
+    "parent": "Scope-CE-021-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-218",
+   "label": "입ㆍ출고 수불대장 관리 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-218",
+    "label": "입ㆍ출고 수불대장 관리 능력",
+    "parent": "Scope-CE-021-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-219",
+   "label": "사무물품 재물 조사 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-219",
+    "label": "사무물품 재물 조사 능력",
+    "parent": "Scope-CE-021-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-220",
+   "label": "사무물품 구매 기안 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-220",
+    "label": "사무물품 구매 기안 능력",
+    "parent": "Scope-CE-021-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-221",
+   "label": "불용처분 의뢰 및 처리 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-221",
+    "label": "불용처분 의뢰 및 처리 능력",
+    "parent": "Scope-CE-021-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-222",
+   "label": "꼼꼼한 관리 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-222",
+    "label": "꼼꼼한 관리 태도",
+    "parent": "Scope-CE-021-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-223",
+   "label": "비품과 소모품을 정확하게 파악하려는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-223",
+    "label": "비품과 소모품을 정확하게 파악하려는 태도",
+    "parent": "Scope-CE-021-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-224",
+   "label": "조명의 용도별 조도 기준",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-224",
+    "label": "조명의 용도별 조도 기준",
+    "parent": "Scope-CE-022-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-225",
+   "label": "사무환경 관리 규정",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-225",
+    "label": "사무환경 관리 규정",
+    "parent": "Scope-CE-022-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-226",
+   "label": "비치된 물품의 종류",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-226",
+    "label": "비치된 물품의 종류",
+    "parent": "Scope-CE-022-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-227",
+   "label": "안전보건 관리 규정",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-227",
+    "label": "안전보건 관리 규정",
+    "parent": "Scope-CE-022-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-228",
+   "label": "사무환경점검표 작성 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-228",
+    "label": "사무환경점검표 작성 능력",
+    "parent": "Scope-CE-022-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-229",
+   "label": "사무기기 및 물품 구매 기안 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-229",
+    "label": "사무기기 및 물품 구매 기안 능력",
+    "parent": "Scope-CE-022-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-230",
+   "label": "사무기기 및 물품 배치ㆍ관리 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-230",
+    "label": "사무기기 및 물품 배치ㆍ관리 능력",
+    "parent": "Scope-CE-022-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-231",
+   "label": "탕비용품의 보관 및 청결 유지 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-231",
+    "label": "탕비용품의 보관 및 청결 유지 능력",
+    "parent": "Scope-CE-022-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-232",
+   "label": "세심하게 관찰하려는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-232",
+    "label": "세심하게 관찰하려는 태도",
+    "parent": "Scope-CE-022-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-233",
+   "label": "적극적인 사무환경 개선 및 문제해결 의지",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-233",
+    "label": "적극적인 사무환경 개선 및 문제해결 의지",
+    "parent": "Scope-CE-022-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-234",
+   "label": "부서원 의견을 경청하려는 자세",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-234",
+    "label": "부서원 의견을 경청하려는 자세",
+    "parent": "Scope-CE-022-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-235",
+   "label": "네트워크 장비 운영 매뉴얼",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-235",
+    "label": "네트워크 장비 운영 매뉴얼",
+    "parent": "Scope-CE-023-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-236",
+   "label": "컴퓨터와 사무기기와의 네트워크 관리 매뉴얼",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-236",
+    "label": "컴퓨터와 사무기기와의 네트워크 관리 매뉴얼",
+    "parent": "Scope-CE-023-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-237",
+   "label": "네트워크 오류 발생 시 대응 매뉴얼",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-237",
+    "label": "네트워크 오류 발생 시 대응 매뉴얼",
+    "parent": "Scope-CE-023-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-238",
+   "label": "네트워크 장비별 관리업체 리스트",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-238",
+    "label": "네트워크 장비별 관리업체 리스트",
+    "parent": "Scope-CE-023-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-239",
+   "label": "네트워크 변경 및 오류에 따른 대응 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-239",
+    "label": "네트워크 변경 및 오류에 따른 대응 능력",
+    "parent": "Scope-CE-023-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-240",
+   "label": "기술적 위험에 적극적으로 대처하려는 노력",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-240",
+    "label": "기술적 위험에 적극적으로 대처하려는 노력",
+    "parent": "Scope-CE-023-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-241",
+   "label": "정확하게 업무를 처리하려는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-241",
+    "label": "정확하게 업무를 처리하려는 태도",
+    "parent": "Scope-CE-023-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-242",
+   "label": "적극적으로 협력하려는 자세",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-242",
+    "label": "적극적으로 협력하려는 자세",
+    "parent": "Scope-CE-023-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-243",
+   "label": "협력업체와의 파트너십을 유지하려는 자세",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-243",
+    "label": "협력업체와의 파트너십을 유지하려는 자세",
+    "parent": "Scope-CE-023-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-244",
+   "label": "스마트워크시스템 운영 매뉴얼",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-244",
+    "label": "스마트워크시스템 운영 매뉴얼",
+    "parent": "Scope-CE-024-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-245",
+   "label": "네트워크 보안 규정",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-245",
+    "label": "네트워크 보안 규정",
+    "parent": "Scope-CE-024-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-246",
+   "label": "재택 및 원격근무 운영 지침",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-246",
+    "label": "재택 및 원격근무 운영 지침",
+    "parent": "Scope-CE-024-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-247",
+   "label": "스마트워크시스템 운영 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-247",
+    "label": "스마트워크시스템 운영 능력",
+    "parent": "Scope-CE-024-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-248",
+   "label": "스마트워크시스템 점검 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-248",
+    "label": "스마트워크시스템 점검 능력",
+    "parent": "Scope-CE-024-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-249",
+   "label": "변화하는 근무환경을 수용하는 자세",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-249",
+    "label": "변화하는 근무환경을 수용하는 자세",
+    "parent": "Scope-CE-024-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-250",
+   "label": "부서원 업무향상을 지원하려는 의지",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-250",
+    "label": "부서원 업무향상을 지원하려는 의지",
+    "parent": "Scope-CE-024-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-251",
+   "label": "적극적으로 협력하려는 자세",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-251",
+    "label": "적극적으로 협력하려는 자세",
+    "parent": "Scope-CE-024-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-252",
+   "label": "워드프로세서 프로그램 특성",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-252",
+    "label": "워드프로세서 프로그램 특성",
+    "parent": "Scope-CE-025-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-253",
+   "label": "PC운영체제의 기본 기능",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-253",
+    "label": "PC운영체제의 기본 기능",
+    "parent": "Scope-CE-025-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-254",
+   "label": "문서 작성 규칙",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-254",
+    "label": "문서 작성 규칙",
+    "parent": "Scope-CE-025-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-255",
+   "label": "워드프로세서 프로그램의 편집 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-255",
+    "label": "워드프로세서 프로그램의 편집 능력",
+    "parent": "Scope-CE-025-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-256",
+   "label": "워드프로세서 프로그램의 개체, 표, 차트 활용 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-256",
+    "label": "워드프로세서 프로그램의 개체, 표, 차트 활용 능력",
+    "parent": "Scope-CE-025-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-257",
+   "label": "워드프로세서 프로그램의 저장, 출력 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-257",
+    "label": "워드프로세서 프로그램의 저장, 출력 능력",
+    "parent": "Scope-CE-025-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-258",
+   "label": "업무 처리 규정을 준수하려는 의지",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-258",
+    "label": "업무 처리 규정을 준수하려는 의지",
+    "parent": "Scope-CE-025-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-259",
+   "label": "문서 작성 절차 지침을 준수하려는 의지",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-259",
+    "label": "문서 작성 절차 지침을 준수하려는 의지",
+    "parent": "Scope-CE-025-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-260",
+   "label": "정확하게 업무를 처리하려는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-260",
+    "label": "정확하게 업무를 처리하려는 태도",
+    "parent": "Scope-CE-025-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-261",
+   "label": "스프레드시트 프로그램 특성",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-261",
+    "label": "스프레드시트 프로그램 특성",
+    "parent": "Scope-CE-026-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-262",
+   "label": "스프레드시트 프로그램의 기능별 특성",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-262",
+    "label": "스프레드시트 프로그램의 기능별 특성",
+    "parent": "Scope-CE-026-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-263",
+   "label": "PC운영체제의 기본 기능",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-263",
+    "label": "PC운영체제의 기본 기능",
+    "parent": "Scope-CE-026-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-264",
+   "label": "정보 보안 및 시스템 보안 지식",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-264",
+    "label": "정보 보안 및 시스템 보안 지식",
+    "parent": "Scope-CE-026-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-265",
+   "label": "스프레드시트 프로그램의 입력 및 편집 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-265",
+    "label": "스프레드시트 프로그램의 입력 및 편집 능력",
+    "parent": "Scope-CE-026-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-266",
+   "label": "스프레드시트 프로그램의 테이블 활용 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-266",
+    "label": "스프레드시트 프로그램의 테이블 활용 능력",
+    "parent": "Scope-CE-026-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-267",
+   "label": "스프레드시트 프로그램의 보고서 활용 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-267",
+    "label": "스프레드시트 프로그램의 보고서 활용 능력",
+    "parent": "Scope-CE-026-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-268",
+   "label": "정확하게 업무를 처리하려는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-268",
+    "label": "정확하게 업무를 처리하려는 태도",
+    "parent": "Scope-CE-026-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-269",
+   "label": "구성원을 지원하려는 의지",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-269",
+    "label": "구성원을 지원하려는 의지",
+    "parent": "Scope-CE-026-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-270",
+   "label": "개인정보보호법 준수하려는 노력",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-270",
+    "label": "개인정보보호법 준수하려는 노력",
+    "parent": "Scope-CE-026-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-271",
+   "label": "데이터베이스 프로그램 특성",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-271",
+    "label": "데이터베이스 프로그램 특성",
+    "parent": "Scope-CE-027-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-272",
+   "label": "데이터베이스 파일 관리의 기술적 지식",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-272",
+    "label": "데이터베이스 파일 관리의 기술적 지식",
+    "parent": "Scope-CE-027-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-273",
+   "label": "정보 보안 및 시스템 보안 지식",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-273",
+    "label": "정보 보안 및 시스템 보안 지식",
+    "parent": "Scope-CE-027-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-274",
+   "label": "PC운영체제의 기본 기능",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-274",
+    "label": "PC운영체제의 기본 기능",
+    "parent": "Scope-CE-027-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-275",
+   "label": "스프레드시트 프로그램의 입력 및 편집 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-275",
+    "label": "스프레드시트 프로그램의 입력 및 편집 능력",
+    "parent": "Scope-CE-027-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-276",
+   "label": "스프레드시트 프로그램의 테이블 활용 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-276",
+    "label": "스프레드시트 프로그램의 테이블 활용 능력",
+    "parent": "Scope-CE-027-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-277",
+   "label": "스프레드시트 프로그램의 보고서 활용 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-277",
+    "label": "스프레드시트 프로그램의 보고서 활용 능력",
+    "parent": "Scope-CE-027-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-278",
+   "label": "정확하게 업무를 처리하려는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-278",
+    "label": "정확하게 업무를 처리하려는 태도",
+    "parent": "Scope-CE-027-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-279",
+   "label": "구성원을 지원하려는 의지",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-279",
+    "label": "구성원을 지원하려는 의지",
+    "parent": "Scope-CE-027-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-280",
+   "label": "개인정보보호법을 준수하려는 노력",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-280",
+    "label": "개인정보보호법을 준수하려는 노력",
+    "parent": "Scope-CE-027-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-281",
+   "label": "프레젠테이션 프로그램 특성",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-281",
+    "label": "프레젠테이션 프로그램 특성",
+    "parent": "Scope-CE-028-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-282",
+   "label": "프레젠테이션의 논리적 구성 절차",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-282",
+    "label": "프레젠테이션의 논리적 구성 절차",
+    "parent": "Scope-CE-028-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-283",
+   "label": "PC운영체제의 기본 기능",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-283",
+    "label": "PC운영체제의 기본 기능",
+    "parent": "Scope-CE-028-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-284",
+   "label": "프레젠테이션 프로그램의 텍스트와 도형 입력 기술",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-284",
+    "label": "프레젠테이션 프로그램의 텍스트와 도형 입력 기술",
+    "parent": "Scope-CE-028-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-285",
+   "label": "프레젠테이션 프로그램의 표와 차트 편집 기술",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-285",
+    "label": "프레젠테이션 프로그램의 표와 차트 편집 기술",
+    "parent": "Scope-CE-028-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-286",
+   "label": "프레젠테이션 프로그램의 멀티 효과 활용 기술",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-286",
+    "label": "프레젠테이션 프로그램의 멀티 효과 활용 기술",
+    "parent": "Scope-CE-028-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-287",
+   "label": "정확하게 업무를 처리하려는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-287",
+    "label": "정확하게 업무를 처리하려는 태도",
+    "parent": "Scope-CE-028-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-288",
+   "label": "구성원을 지원하려는 의지",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-288",
+    "label": "구성원을 지원하려는 의지",
+    "parent": "Scope-CE-028-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-289",
+   "label": "부서원과의 팀워크를 지향하려는 노력",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-289",
+    "label": "부서원과의 팀워크를 지향하려는 노력",
+    "parent": "Scope-CE-028-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-290",
+   "label": "그룹웨어 매뉴얼",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-290",
+    "label": "그룹웨어 매뉴얼",
+    "parent": "Scope-CE-029-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-291",
+   "label": "전자문서 작성 규칙",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-291",
+    "label": "전자문서 작성 규칙",
+    "parent": "Scope-CE-029-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-292",
+   "label": "전자결재 프로세스",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-292",
+    "label": "전자결재 프로세스",
+    "parent": "Scope-CE-029-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-293",
+   "label": "위임 전결 규정",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-293",
+    "label": "위임 전결 규정",
+    "parent": "Scope-CE-029-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-294",
+   "label": "그룹웨어 활용 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-294",
+    "label": "그룹웨어 활용 능력",
+    "parent": "Scope-CE-029-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-295",
+   "label": "기안문 편집기 활용 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-295",
+    "label": "기안문 편집기 활용 능력",
+    "parent": "Scope-CE-029-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-296",
+   "label": "전자결재 문서 처리 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-296",
+    "label": "전자결재 문서 처리 능력",
+    "parent": "Scope-CE-029-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-297",
+   "label": "조직 내 규정을 준수하려는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-297",
+    "label": "조직 내 규정을 준수하려는 태도",
+    "parent": "Scope-CE-029-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-298",
+   "label": "개인정보보호법을 준수하려는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-298",
+    "label": "개인정보보호법을 준수하려는 태도",
+    "parent": "Scope-CE-029-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-299",
+   "label": "정확하게 업무를 처리하려는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-299",
+    "label": "정확하게 업무를 처리하려는 태도",
+    "parent": "Scope-CE-029-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-300",
+   "label": "그룹웨어 매뉴얼",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-300",
+    "label": "그룹웨어 매뉴얼",
+    "parent": "Scope-CE-030-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-301",
+   "label": "부서의 업무 분장 내용",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-301",
+    "label": "부서의 업무 분장 내용",
+    "parent": "Scope-CE-030-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-302",
+   "label": "업무 처리 규정",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-302",
+    "label": "업무 처리 규정",
+    "parent": "Scope-CE-030-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-303",
+   "label": "그룹웨어 활용 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-303",
+    "label": "그룹웨어 활용 능력",
+    "parent": "Scope-CE-030-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-304",
+   "label": "협업의 목적과 대상 파악 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-304",
+    "label": "협업의 목적과 대상 파악 능력",
+    "parent": "Scope-CE-030-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-305",
+   "label": "구성원 간 의견 조율 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-305",
+    "label": "구성원 간 의견 조율 능력",
+    "parent": "Scope-CE-030-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-306",
+   "label": "협업대상자에 대한 존중",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-306",
+    "label": "협업대상자에 대한 존중",
+    "parent": "Scope-CE-030-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-307",
+   "label": "정확하게 업무를 처리하려는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-307",
+    "label": "정확하게 업무를 처리하려는 태도",
+    "parent": "Scope-CE-030-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-308",
+   "label": "문제해결을 위한 노력",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-308",
+    "label": "문제해결을 위한 노력",
+    "parent": "Scope-CE-030-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-309",
+   "label": "적극적인 협업 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-309",
+    "label": "적극적인 협업 태도",
+    "parent": "Scope-CE-030-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-310",
+   "label": "그룹웨어 매뉴얼",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-310",
+    "label": "그룹웨어 매뉴얼",
+    "parent": "Scope-CE-031-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-311",
+   "label": "조직 내 자원 관리 규정",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-311",
+    "label": "조직 내 자원 관리 규정",
+    "parent": "Scope-CE-031-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-312",
+   "label": "조직 내 근태 규정",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-312",
+    "label": "조직 내 근태 규정",
+    "parent": "Scope-CE-031-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-313",
+   "label": "그룹웨어 활용 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-313",
+    "label": "그룹웨어 활용 능력",
+    "parent": "Scope-CE-031-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-314",
+   "label": "조직 내 자원 활용 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-314",
+    "label": "조직 내 자원 활용 능력",
+    "parent": "Scope-CE-031-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-315",
+   "label": "근태관리 기능 활용 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-315",
+    "label": "근태관리 기능 활용 능력",
+    "parent": "Scope-CE-031-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-316",
+   "label": "조직 내 규정을 준수하려는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-316",
+    "label": "조직 내 규정을 준수하려는 태도",
+    "parent": "Scope-CE-031-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-317",
+   "label": "개인정보보호법을 준수하려는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-317",
+    "label": "개인정보보호법을 준수하려는 태도",
+    "parent": "Scope-CE-031-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-318",
+   "label": "정확하게 업무를 처리하려는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-318",
+    "label": "정확하게 업무를 처리하려는 태도",
+    "parent": "Scope-CE-031-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-319",
+   "label": "데이터베이스 일반적 특성",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-319",
+    "label": "데이터베이스 일반적 특성",
+    "parent": "Scope-CE-032-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-320",
+   "label": "기업 내부 데이터 정보",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-320",
+    "label": "기업 내부 데이터 정보",
+    "parent": "Scope-CE-032-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-321",
+   "label": "경영정보 및 분석 데이터 확보 방법",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-321",
+    "label": "경영정보 및 분석 데이터 확보 방법",
+    "parent": "Scope-CE-032-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-322",
+   "label": "시각화도구 종류 및 특징",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-322",
+    "label": "시각화도구 종류 및 특징",
+    "parent": "Scope-CE-032-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-323",
+   "label": "시각화도구 선정 기준",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-323",
+    "label": "시각화도구 선정 기준",
+    "parent": "Scope-CE-032-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-324",
+   "label": "경영정보시각화 필요과제 발굴 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-324",
+    "label": "경영정보시각화 필요과제 발굴 능력",
+    "parent": "Scope-CE-032-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-325",
+   "label": "과제요구사항 파악 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-325",
+    "label": "과제요구사항 파악 능력",
+    "parent": "Scope-CE-032-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-326",
+   "label": "시각화 목표 설정 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-326",
+    "label": "시각화 목표 설정 능력",
+    "parent": "Scope-CE-032-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-327",
+   "label": "과제 및 요구사항에 대한 분석적 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-327",
+    "label": "과제 및 요구사항에 대한 분석적 태도",
+    "parent": "Scope-CE-032-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-328",
+   "label": "시각화 목표를 설정하는 논리적 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-328",
+    "label": "시각화 목표를 설정하는 논리적 태도",
+    "parent": "Scope-CE-032-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-329",
+   "label": "관련 부서에 필요 데이터를 요청하는 적극적이고 협력적인 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-329",
+    "label": "관련 부서에 필요 데이터를 요청하는 적극적이고 협력적인 태도",
+    "parent": "Scope-CE-032-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-330",
+   "label": "최신 시각화도구/기술에 대한 탐구 및 학습 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-330",
+    "label": "최신 시각화도구/기술에 대한 탐구 및 학습 태도",
+    "parent": "Scope-CE-032-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-331",
+   "label": "데이터의 종류 및 특성",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-331",
+    "label": "데이터의 종류 및 특성",
+    "parent": "Scope-CE-033-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-332",
+   "label": "데이터의 구조",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-332",
+    "label": "데이터의 구조",
+    "parent": "Scope-CE-033-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-333",
+   "label": "데이터 종류별 가공 방법",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-333",
+    "label": "데이터 종류별 가공 방법",
+    "parent": "Scope-CE-033-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-334",
+   "label": "데이터 정제, 변환, 분리, 결합의 특징",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-334",
+    "label": "데이터 정제, 변환, 분리, 결합의 특징",
+    "parent": "Scope-CE-033-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-335",
+   "label": "시각화목표에 부합하는 데이터 선정 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-335",
+    "label": "시각화목표에 부합하는 데이터 선정 능력",
+    "parent": "Scope-CE-033-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-336",
+   "label": "데이터분석도구 활용 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-336",
+    "label": "데이터분석도구 활용 능력",
+    "parent": "Scope-CE-033-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-337",
+   "label": "데이터 종류 식별 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-337",
+    "label": "데이터 종류 식별 능력",
+    "parent": "Scope-CE-033-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-338",
+   "label": "데이터 적합성 검토 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-338",
+    "label": "데이터 적합성 검토 능력",
+    "parent": "Scope-CE-033-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-339",
+   "label": "데이터의 종류, 구조, 특성을 정확히 파악하려는 자세",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-339",
+    "label": "데이터의 종류, 구조, 특성을 정확히 파악하려는 자세",
+    "parent": "Scope-CE-033-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-340",
+   "label": "데이터의 정확성을 추구하는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-340",
+    "label": "데이터의 정확성을 추구하는 태도",
+    "parent": "Scope-CE-033-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-341",
+   "label": "기업 내 데이터 수집 및 활용에 대한 윤리적 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-341",
+    "label": "기업 내 데이터 수집 및 활용에 대한 윤리적 태도",
+    "parent": "Scope-CE-033-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-342",
+   "label": "경영정보시각화 목표 및 활용 방안",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-342",
+    "label": "경영정보시각화 목표 및 활용 방안",
+    "parent": "Scope-CE-034-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-343",
+   "label": "활용 시각화도구의 주요 기능",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-343",
+    "label": "활용 시각화도구의 주요 기능",
+    "parent": "Scope-CE-034-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-344",
+   "label": "인포그래픽 유형과 원리",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-344",
+    "label": "인포그래픽 유형과 원리",
+    "parent": "Scope-CE-034-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-345",
+   "label": "스토리보드 작성 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-345",
+    "label": "스토리보드 작성 능력",
+    "parent": "Scope-CE-034-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-346",
+   "label": "개별 시각화요소 배치 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-346",
+    "label": "개별 시각화요소 배치 능력",
+    "parent": "Scope-CE-034-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-347",
+   "label": "시각화디자인 원칙 및 원리 적용 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-347",
+    "label": "시각화디자인 원칙 및 원리 적용 능력",
+    "parent": "Scope-CE-034-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-348",
+   "label": "시각화도구를 활용한 시각화요소 구현 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-348",
+    "label": "시각화도구를 활용한 시각화요소 구현 능력",
+    "parent": "Scope-CE-034-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-349",
+   "label": "시각표현 극대화 방법을 적용하여 내용을 강조하려는 세심한 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-349",
+    "label": "시각표현 극대화 방법을 적용하여 내용을 강조하려는 세심한 태도",
+    "parent": "Scope-CE-034-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-350",
+   "label": "다양한 시각화디자인 기법을 활용하고자 하는 심미적 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-350",
+    "label": "다양한 시각화디자인 기법을 활용하고자 하는 심미적 태도",
+    "parent": "Scope-CE-034-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-351",
+   "label": "최신 시각화도구/기술을 학습하려는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-351",
+    "label": "최신 시각화도구/기술을 학습하려는 태도",
+    "parent": "Scope-CE-034-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-352",
+   "label": "경영정보시각화 목표 및 활용 방안",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-352",
+    "label": "경영정보시각화 목표 및 활용 방안",
+    "parent": "Scope-CE-035-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-353",
+   "label": "경영정보시각화 사용자 특성",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-353",
+    "label": "경영정보시각화 사용자 특성",
+    "parent": "Scope-CE-035-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-354",
+   "label": "온라인 및 오프라인 문서 배포 방식",
+   "type": "knowledge",
+   "owl_class": {
+    "id": "Scope-KSA-354",
+    "label": "온라인 및 오프라인 문서 배포 방식",
+    "parent": "Scope-CE-035-hasKnowledge"
+   }
+  },
+  {
+   "id": "KSA-355",
+   "label": "시각화 결과 해석 기술",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-355",
+    "label": "시각화 결과 해석 기술",
+    "parent": "Scope-CE-035-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-356",
+   "label": "보고서 작성 기술",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-356",
+    "label": "보고서 작성 기술",
+    "parent": "Scope-CE-035-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-357",
+   "label": "시각화 품질 검토 능력",
+   "type": "skill",
+   "owl_class": {
+    "id": "Scope-KSA-357",
+    "label": "시각화 품질 검토 능력",
+    "parent": "Scope-CE-035-hasSkill"
+   }
+  },
+  {
+   "id": "KSA-358",
+   "label": "시각화 결과물 사용자를 정확하게 파악하려는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-358",
+    "label": "시각화 결과물 사용자를 정확하게 파악하려는 태도",
+    "parent": "Scope-CE-035-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-359",
+   "label": "정확하게 보고서를 작성하려는 적극적인 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-359",
+    "label": "정확하게 보고서를 작성하려는 적극적인 태도",
+    "parent": "Scope-CE-035-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-360",
+   "label": "작성된 보고서를 적극적으로 공유하려는 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-360",
+    "label": "작성된 보고서를 적극적으로 공유하려는 태도",
+    "parent": "Scope-CE-035-hasAttitude"
+   }
+  },
+  {
+   "id": "KSA-361",
+   "label": "데이터를 최신화하고자 하는 적극적인 태도",
+   "type": "attitude",
+   "owl_class": {
+    "id": "Scope-KSA-361",
+    "label": "데이터를 최신화하고자 하는 적극적인 태도",
+    "parent": "Scope-CE-035-hasAttitude"
+   }
+  },
+  {
+   "id": "Area-1",
+   "label": "의사소통능력",
+   "type": "area"
+  },
+  {
+   "id": "BC-001",
+   "label": "경청 능력",
+   "type": "basic"
+  },
+  {
+   "id": "BC-002",
+   "label": "기초외국어 능력",
+   "type": "basic"
+  },
+  {
+   "id": "BC-003",
+   "label": "문서이해 능력",
+   "type": "basic"
+  },
+  {
+   "id": "BC-004",
+   "label": "문서작성 능력",
+   "type": "basic"
+  },
+  {
+   "id": "BC-005",
+   "label": "의사표현 능력",
+   "type": "basic"
+  },
+  {
+   "id": "Area-2",
+   "label": "수리능력",
+   "type": "area"
+  },
+  {
+   "id": "BC-006",
+   "label": "기초연산 능력",
+   "type": "basic"
+  },
+  {
+   "id": "BC-007",
+   "label": "기초통계 능력",
+   "type": "basic"
+  },
+  {
+   "id": "BC-008",
+   "label": "도표분석 능력",
+   "type": "basic"
+  },
+  {
+   "id": "BC-009",
+   "label": "도표작성 능력",
+   "type": "basic"
+  },
+  {
+   "id": "Area-3",
+   "label": "문제해결능력",
+   "type": "area"
+  },
+  {
+   "id": "BC-010",
+   "label": "문제처리 능력",
+   "type": "basic"
+  },
+  {
+   "id": "BC-011",
+   "label": "사고력",
+   "type": "basic"
+  },
+  {
+   "id": "Area-4",
+   "label": "자원관리능력",
+   "type": "area"
+  },
+  {
+   "id": "BC-012",
+   "label": "물적자원관리 능력",
+   "type": "basic"
+  },
+  {
+   "id": "BC-013",
+   "label": "시간자원관리 능력",
+   "type": "basic"
+  },
+  {
+   "id": "BC-014",
+   "label": "예산자원관리 능력",
+   "type": "basic"
+  },
+  {
+   "id": "BC-015",
+   "label": "인적자원관리 능력",
+   "type": "basic"
+  },
+  {
+   "id": "Area-5",
+   "label": "대인관계능력",
+   "type": "area"
+  },
+  {
+   "id": "BC-016",
+   "label": "갈등관리 능력",
+   "type": "basic"
+  },
+  {
+   "id": "BC-017",
+   "label": "고객 서비스 능력",
+   "type": "basic"
+  },
+  {
+   "id": "BC-018",
+   "label": "리더십 능력",
+   "type": "basic"
+  },
+  {
+   "id": "BC-019",
+   "label": "팀워크 능력",
+   "type": "basic"
+  },
+  {
+   "id": "BC-020",
+   "label": "협상 능력",
+   "type": "basic"
+  },
+  {
+   "id": "Area-6",
+   "label": "정보능력",
+   "type": "area"
+  },
+  {
+   "id": "BC-021",
+   "label": "정보처리 능력",
+   "type": "basic"
+  },
+  {
+   "id": "BC-022",
+   "label": "컴퓨터활용 능력",
+   "type": "basic"
+  },
+  {
+   "id": "Area-7",
+   "label": "조직이해능력",
+   "type": "area"
+  },
+  {
+   "id": "BC-023",
+   "label": "경영이해 능력",
+   "type": "basic"
+  },
+  {
+   "id": "BC-024",
+   "label": "국제감각",
+   "type": "basic"
+  },
+  {
+   "id": "BC-025",
+   "label": "업무이해 능력",
+   "type": "basic"
+  },
+  {
+   "id": "BC-026",
+   "label": "조직체제이해 능력",
+   "type": "basic"
+  },
+  {
+   "id": "Area-8",
+   "label": "직업윤리",
+   "type": "area"
+  },
+  {
+   "id": "BC-027",
+   "label": "공동체윤리",
+   "type": "basic"
+  },
+  {
+   "id": "BC-028",
+   "label": "근로윤리",
+   "type": "basic"
+  },
+  {
+   "id": "NCS-02",
+   "label": "대분류 02. 경영·회계·사무",
+   "type": "classification",
+   "code": "02",
+   "owl_class": {
+    "id": "Scope-NCS-02",
+    "label": "대분류 02. 경영·회계·사무",
+    "comment": "대분류 02. 경영·회계·사무 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS"
+   }
+  },
+  {
+   "id": "NCS-0202",
+   "label": "중분류 02. 총무·인사",
+   "type": "classification",
+   "code": "0202",
+   "owl_class": {
+    "id": "Scope-NCS-0202",
+    "label": "중분류 02. 총무·인사",
+    "comment": "중분류 02. 총무·인사 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS-02"
+   }
+  },
+  {
+   "id": "NCS-020203",
+   "label": "소분류 03. 일반사무",
+   "type": "classification",
+   "code": "020203",
+   "owl_class": {
+    "id": "Scope-NCS-020203",
+    "label": "소분류 03. 일반사무",
+    "comment": "소분류 03. 일반사무 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS-0202"
+   }
+  },
+  {
+   "id": "NCS-02020302",
+   "label": "세분류 02. 사무행정",
+   "type": "classification",
+   "code": "02020302",
+   "owl_class": {
+    "id": "Scope-NCS-02020302",
+    "label": "세분류 02. 사무행정",
+    "comment": "세분류 02. 사무행정 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS-020203"
+   }
+  },
+  {
+   "id": "NCS",
+   "label": "NCS 직무분류",
+   "type": "classification",
+   "owl_class": {
+    "id": "Scope-NCS",
+    "label": "NCS 직무분류 트리",
+    "comment": "NCS 직무분류 범위에 해당하는 업무를 분류하는 클래스."
+   }
+  },
+  {
+   "id": "NCS-01",
+   "label": "대분류 01. 사업관리",
+   "type": "classification",
+   "code": "01",
+   "owl_class": {
+    "id": "Scope-NCS-01",
+    "label": "대분류 01. 사업관리",
+    "comment": "대분류 01. 사업관리 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS"
+   }
+  },
+  {
+   "id": "NCS-03",
+   "label": "대분류 03. 금융·보험",
+   "type": "classification",
+   "code": "03",
+   "owl_class": {
+    "id": "Scope-NCS-03",
+    "label": "대분류 03. 금융·보험",
+    "comment": "대분류 03. 금융·보험 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS"
+   }
+  },
+  {
+   "id": "NCS-04",
+   "label": "대분류 04. 교육·자연·사회과학",
+   "type": "classification",
+   "code": "04",
+   "owl_class": {
+    "id": "Scope-NCS-04",
+    "label": "대분류 04. 교육·자연·사회과학",
+    "comment": "대분류 04. 교육·자연·사회과학 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS"
+   }
+  },
+  {
+   "id": "NCS-05",
+   "label": "대분류 05. 법률·경찰·소방·교도·국방",
+   "type": "classification",
+   "code": "05",
+   "owl_class": {
+    "id": "Scope-NCS-05",
+    "label": "대분류 05. 법률·경찰·소방·교도·국방",
+    "comment": "대분류 05. 법률·경찰·소방·교도·국방 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS"
+   }
+  },
+  {
+   "id": "NCS-06",
+   "label": "대분류 06. 보건·의료",
+   "type": "classification",
+   "code": "06",
+   "owl_class": {
+    "id": "Scope-NCS-06",
+    "label": "대분류 06. 보건·의료",
+    "comment": "대분류 06. 보건·의료 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS"
+   }
+  },
+  {
+   "id": "NCS-07",
+   "label": "대분류 07. 사회복지·종교",
+   "type": "classification",
+   "code": "07",
+   "owl_class": {
+    "id": "Scope-NCS-07",
+    "label": "대분류 07. 사회복지·종교",
+    "comment": "대분류 07. 사회복지·종교 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS"
+   }
+  },
+  {
+   "id": "NCS-08",
+   "label": "대분류 08. 문화·예술·디자인·방송",
+   "type": "classification",
+   "code": "08",
+   "owl_class": {
+    "id": "Scope-NCS-08",
+    "label": "대분류 08. 문화·예술·디자인·방송",
+    "comment": "대분류 08. 문화·예술·디자인·방송 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS"
+   }
+  },
+  {
+   "id": "NCS-09",
+   "label": "대분류 09. 운전·운송",
+   "type": "classification",
+   "code": "09",
+   "owl_class": {
+    "id": "Scope-NCS-09",
+    "label": "대분류 09. 운전·운송",
+    "comment": "대분류 09. 운전·운송 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS"
+   }
+  },
+  {
+   "id": "NCS-10",
+   "label": "대분류 10. 영업판매",
+   "type": "classification",
+   "code": "10",
+   "owl_class": {
+    "id": "Scope-NCS-10",
+    "label": "대분류 10. 영업판매",
+    "comment": "대분류 10. 영업판매 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS"
+   }
+  },
+  {
+   "id": "NCS-11",
+   "label": "대분류 11. 경비·청소",
+   "type": "classification",
+   "code": "11",
+   "owl_class": {
+    "id": "Scope-NCS-11",
+    "label": "대분류 11. 경비·청소",
+    "comment": "대분류 11. 경비·청소 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS"
+   }
+  },
+  {
+   "id": "NCS-12",
+   "label": "대분류 12. 이용·숙박·여행·오락·스포츠",
+   "type": "classification",
+   "code": "12",
+   "owl_class": {
+    "id": "Scope-NCS-12",
+    "label": "대분류 12. 이용·숙박·여행·오락·스포츠",
+    "comment": "대분류 12. 이용·숙박·여행·오락·스포츠 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS"
+   }
+  },
+  {
+   "id": "NCS-13",
+   "label": "대분류 13. 음식서비스",
+   "type": "classification",
+   "code": "13",
+   "owl_class": {
+    "id": "Scope-NCS-13",
+    "label": "대분류 13. 음식서비스",
+    "comment": "대분류 13. 음식서비스 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS"
+   }
+  },
+  {
+   "id": "NCS-14",
+   "label": "대분류 14. 건설",
+   "type": "classification",
+   "code": "14",
+   "owl_class": {
+    "id": "Scope-NCS-14",
+    "label": "대분류 14. 건설",
+    "comment": "대분류 14. 건설 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS"
+   }
+  },
+  {
+   "id": "NCS-15",
+   "label": "대분류 15. 기계",
+   "type": "classification",
+   "code": "15",
+   "owl_class": {
+    "id": "Scope-NCS-15",
+    "label": "대분류 15. 기계",
+    "comment": "대분류 15. 기계 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS"
+   }
+  },
+  {
+   "id": "NCS-16",
+   "label": "대분류 16. 재료",
+   "type": "classification",
+   "code": "16",
+   "owl_class": {
+    "id": "Scope-NCS-16",
+    "label": "대분류 16. 재료",
+    "comment": "대분류 16. 재료 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS"
+   }
+  },
+  {
+   "id": "NCS-17",
+   "label": "대분류 17. 화학·바이오",
+   "type": "classification",
+   "code": "17",
+   "owl_class": {
+    "id": "Scope-NCS-17",
+    "label": "대분류 17. 화학·바이오",
+    "comment": "대분류 17. 화학·바이오 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS"
+   }
+  },
+  {
+   "id": "NCS-18",
+   "label": "대분류 18. 섬유·의복",
+   "type": "classification",
+   "code": "18",
+   "owl_class": {
+    "id": "Scope-NCS-18",
+    "label": "대분류 18. 섬유·의복",
+    "comment": "대분류 18. 섬유·의복 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS"
+   }
+  },
+  {
+   "id": "NCS-19",
+   "label": "대분류 19. 전기·전자",
+   "type": "classification",
+   "code": "19",
+   "owl_class": {
+    "id": "Scope-NCS-19",
+    "label": "대분류 19. 전기·전자",
+    "comment": "대분류 19. 전기·전자 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS"
+   }
+  },
+  {
+   "id": "NCS-20",
+   "label": "대분류 20. 정보통신",
+   "type": "classification",
+   "code": "20",
+   "owl_class": {
+    "id": "Scope-NCS-20",
+    "label": "대분류 20. 정보통신",
+    "comment": "대분류 20. 정보통신 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS"
+   }
+  },
+  {
+   "id": "NCS-21",
+   "label": "대분류 21. 식품가공",
+   "type": "classification",
+   "code": "21",
+   "owl_class": {
+    "id": "Scope-NCS-21",
+    "label": "대분류 21. 식품가공",
+    "comment": "대분류 21. 식품가공 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS"
+   }
+  },
+  {
+   "id": "NCS-22",
+   "label": "대분류 22. 인쇄·목재·가구·공예",
+   "type": "classification",
+   "code": "22",
+   "owl_class": {
+    "id": "Scope-NCS-22",
+    "label": "대분류 22. 인쇄·목재·가구·공예",
+    "comment": "대분류 22. 인쇄·목재·가구·공예 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS"
+   }
+  },
+  {
+   "id": "NCS-23",
+   "label": "대분류 23. 환경·에너지·안전",
+   "type": "classification",
+   "code": "23",
+   "owl_class": {
+    "id": "Scope-NCS-23",
+    "label": "대분류 23. 환경·에너지·안전",
+    "comment": "대분류 23. 환경·에너지·안전 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS"
+   }
+  },
+  {
+   "id": "NCS-24",
+   "label": "대분류 24. 농림어업",
+   "type": "classification",
+   "code": "24",
+   "owl_class": {
+    "id": "Scope-NCS-24",
+    "label": "대분류 24. 농림어업",
+    "comment": "대분류 24. 농림어업 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS"
+   }
+  },
+  {
+   "id": "NCS-0201",
+   "label": "중분류 01. 기획사무",
+   "type": "classification",
+   "code": "0201",
+   "owl_class": {
+    "id": "Scope-NCS-0201",
+    "label": "중분류 01. 기획사무",
+    "comment": "중분류 01. 기획사무 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS-02"
+   }
+  },
+  {
+   "id": "NCS-0203",
+   "label": "중분류 03. 재무·회계",
+   "type": "classification",
+   "code": "0203",
+   "owl_class": {
+    "id": "Scope-NCS-0203",
+    "label": "중분류 03. 재무·회계",
+    "comment": "중분류 03. 재무·회계 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS-02"
+   }
+  },
+  {
+   "id": "NCS-0204",
+   "label": "중분류 04. 생산·품질관리",
+   "type": "classification",
+   "code": "0204",
+   "owl_class": {
+    "id": "Scope-NCS-0204",
+    "label": "중분류 04. 생산·품질관리",
+    "comment": "중분류 04. 생산·품질관리 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS-02"
+   }
+  },
+  {
+   "id": "NCS-020201",
+   "label": "소분류 01. 총무",
+   "type": "classification",
+   "code": "020201",
+   "owl_class": {
+    "id": "Scope-NCS-020201",
+    "label": "소분류 01. 총무",
+    "comment": "소분류 01. 총무 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS-0202"
+   }
+  },
+  {
+   "id": "NCS-020202",
+   "label": "소분류 02. 인사·조직",
+   "type": "classification",
+   "code": "020202",
+   "owl_class": {
+    "id": "Scope-NCS-020202",
+    "label": "소분류 02. 인사·조직",
+    "comment": "소분류 02. 인사·조직 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS-0202"
+   }
+  },
+  {
+   "id": "NCS-02020301",
+   "label": "세분류 01. 비서",
+   "type": "classification",
+   "code": "02020301",
+   "owl_class": {
+    "id": "Scope-NCS-02020301",
+    "label": "세분류 01. 비서",
+    "comment": "세분류 01. 비서 범위에 해당하는 업무를 분류하는 클래스.",
+    "parent": "Scope-NCS-020203"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "CU-001",
+   "target": "CE-001",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-001",
+   "target": "CE-002",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-001",
+   "target": "CE-003",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-001",
+   "target": "CE-004",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-002",
+   "target": "CE-005",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-002",
+   "target": "CE-006",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-002",
+   "target": "CE-007",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-003",
+   "target": "CE-008",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-003",
+   "target": "CE-009",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-003",
+   "target": "CE-010",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-003",
+   "target": "CE-011",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-004",
+   "target": "CE-012",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-004",
+   "target": "CE-013",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-004",
+   "target": "CE-014",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-004",
+   "target": "CE-015",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-005",
+   "target": "CE-016",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-005",
+   "target": "CE-017",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-005",
+   "target": "CE-018",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-005",
+   "target": "CE-019",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-006",
+   "target": "CE-020",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-006",
+   "target": "CE-021",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-006",
+   "target": "CE-022",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-006",
+   "target": "CE-023",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-006",
+   "target": "CE-024",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-007",
+   "target": "CE-025",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-007",
+   "target": "CE-026",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-007",
+   "target": "CE-027",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-007",
+   "target": "CE-028",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-008",
+   "target": "CE-029",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-008",
+   "target": "CE-030",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-008",
+   "target": "CE-031",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-009",
+   "target": "CE-032",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-009",
+   "target": "CE-033",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-009",
+   "target": "CE-034",
+   "type": "element_of"
+  },
+  {
+   "source": "CU-009",
+   "target": "CE-035",
+   "type": "element_of"
+  },
+  {
+   "source": "CE-001",
+   "target": "PC-001",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-001",
+   "target": "PC-002",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-001",
+   "target": "PC-003",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-001",
+   "target": "KSA-001",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-001",
+   "target": "KSA-002",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-001",
+   "target": "KSA-003",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-001",
+   "target": "KSA-004",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-001",
+   "target": "KSA-005",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-001",
+   "target": "KSA-006",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-001",
+   "target": "KSA-007",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-001",
+   "target": "KSA-008",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-001",
+   "target": "KSA-009",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-001",
+   "target": "KSA-010",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-002",
+   "target": "PC-004",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-002",
+   "target": "PC-005",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-002",
+   "target": "PC-006",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-002",
+   "target": "KSA-011",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-002",
+   "target": "KSA-012",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-002",
+   "target": "KSA-013",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-002",
+   "target": "KSA-014",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-002",
+   "target": "KSA-015",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-002",
+   "target": "KSA-016",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-002",
+   "target": "KSA-017",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-002",
+   "target": "KSA-018",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-002",
+   "target": "KSA-019",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-002",
+   "target": "KSA-020",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-003",
+   "target": "PC-007",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-003",
+   "target": "PC-008",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-003",
+   "target": "PC-009",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-003",
+   "target": "PC-010",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-003",
+   "target": "KSA-021",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-003",
+   "target": "KSA-022",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-003",
+   "target": "KSA-023",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-003",
+   "target": "KSA-024",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-003",
+   "target": "KSA-025",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-003",
+   "target": "KSA-026",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-003",
+   "target": "KSA-027",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-003",
+   "target": "KSA-028",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-003",
+   "target": "KSA-029",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-003",
+   "target": "KSA-030",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-003",
+   "target": "KSA-031",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-004",
+   "target": "PC-011",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-004",
+   "target": "PC-012",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-004",
+   "target": "PC-013",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-004",
+   "target": "PC-014",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-004",
+   "target": "KSA-032",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-004",
+   "target": "KSA-033",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-004",
+   "target": "KSA-034",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-004",
+   "target": "KSA-035",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-004",
+   "target": "KSA-036",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-004",
+   "target": "KSA-037",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-004",
+   "target": "KSA-038",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-004",
+   "target": "KSA-039",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-004",
+   "target": "KSA-040",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-005",
+   "target": "PC-015",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-005",
+   "target": "PC-016",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-005",
+   "target": "PC-017",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-005",
+   "target": "KSA-041",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-005",
+   "target": "KSA-042",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-005",
+   "target": "KSA-043",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-005",
+   "target": "KSA-044",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-005",
+   "target": "KSA-045",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-005",
+   "target": "KSA-046",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-005",
+   "target": "KSA-047",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-005",
+   "target": "KSA-048",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-005",
+   "target": "KSA-049",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-006",
+   "target": "PC-018",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-006",
+   "target": "PC-019",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-006",
+   "target": "PC-020",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-006",
+   "target": "KSA-050",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-006",
+   "target": "KSA-051",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-006",
+   "target": "KSA-052",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-006",
+   "target": "KSA-053",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-006",
+   "target": "KSA-054",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-006",
+   "target": "KSA-055",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-006",
+   "target": "KSA-056",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-006",
+   "target": "KSA-057",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-007",
+   "target": "PC-021",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-007",
+   "target": "PC-022",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-007",
+   "target": "PC-023",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-007",
+   "target": "KSA-058",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-007",
+   "target": "KSA-059",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-007",
+   "target": "KSA-060",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-007",
+   "target": "KSA-061",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-007",
+   "target": "KSA-062",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-007",
+   "target": "KSA-063",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-007",
+   "target": "KSA-064",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-007",
+   "target": "KSA-065",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-007",
+   "target": "KSA-066",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-007",
+   "target": "KSA-067",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-007",
+   "target": "KSA-068",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-007",
+   "target": "KSA-069",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-007",
+   "target": "KSA-070",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-008",
+   "target": "PC-024",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-008",
+   "target": "PC-025",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-008",
+   "target": "PC-026",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-008",
+   "target": "KSA-071",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-008",
+   "target": "KSA-072",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-008",
+   "target": "KSA-073",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-008",
+   "target": "KSA-074",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-008",
+   "target": "KSA-075",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-008",
+   "target": "KSA-076",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-008",
+   "target": "KSA-077",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-008",
+   "target": "KSA-078",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-008",
+   "target": "KSA-079",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-008",
+   "target": "KSA-080",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-009",
+   "target": "PC-027",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-009",
+   "target": "PC-028",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-009",
+   "target": "PC-029",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-009",
+   "target": "KSA-081",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-009",
+   "target": "KSA-082",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-009",
+   "target": "KSA-083",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-009",
+   "target": "KSA-084",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-009",
+   "target": "KSA-085",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-009",
+   "target": "KSA-086",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-009",
+   "target": "KSA-087",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-009",
+   "target": "KSA-088",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-009",
+   "target": "KSA-089",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-009",
+   "target": "KSA-090",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-009",
+   "target": "KSA-091",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-010",
+   "target": "PC-030",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-010",
+   "target": "PC-031",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-010",
+   "target": "PC-032",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-010",
+   "target": "KSA-092",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-010",
+   "target": "KSA-093",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-010",
+   "target": "KSA-094",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-010",
+   "target": "KSA-095",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-010",
+   "target": "KSA-096",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-010",
+   "target": "KSA-097",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-010",
+   "target": "KSA-098",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-010",
+   "target": "KSA-099",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-010",
+   "target": "KSA-100",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-010",
+   "target": "KSA-101",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-011",
+   "target": "PC-033",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-011",
+   "target": "PC-034",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-011",
+   "target": "PC-035",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-011",
+   "target": "KSA-102",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-011",
+   "target": "KSA-103",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-011",
+   "target": "KSA-104",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-011",
+   "target": "KSA-105",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-011",
+   "target": "KSA-106",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-011",
+   "target": "KSA-107",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-011",
+   "target": "KSA-108",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-011",
+   "target": "KSA-109",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-011",
+   "target": "KSA-110",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-011",
+   "target": "KSA-111",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-012",
+   "target": "PC-036",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-012",
+   "target": "PC-037",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-012",
+   "target": "PC-038",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-012",
+   "target": "PC-039",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-012",
+   "target": "PC-040",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-012",
+   "target": "KSA-112",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-012",
+   "target": "KSA-113",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-012",
+   "target": "KSA-114",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-012",
+   "target": "KSA-115",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-012",
+   "target": "KSA-116",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-012",
+   "target": "KSA-117",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-012",
+   "target": "KSA-118",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-012",
+   "target": "KSA-119",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-012",
+   "target": "KSA-120",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-012",
+   "target": "KSA-121",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-013",
+   "target": "PC-041",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-013",
+   "target": "PC-042",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-013",
+   "target": "PC-043",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-013",
+   "target": "PC-044",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-013",
+   "target": "KSA-122",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-013",
+   "target": "KSA-123",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-013",
+   "target": "KSA-124",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-013",
+   "target": "KSA-125",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-013",
+   "target": "KSA-126",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-013",
+   "target": "KSA-127",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-013",
+   "target": "KSA-128",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-013",
+   "target": "KSA-129",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-013",
+   "target": "KSA-130",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-013",
+   "target": "KSA-131",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-013",
+   "target": "KSA-132",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-014",
+   "target": "PC-045",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-014",
+   "target": "PC-046",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-014",
+   "target": "PC-047",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-014",
+   "target": "PC-048",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-014",
+   "target": "KSA-133",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-014",
+   "target": "KSA-134",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-014",
+   "target": "KSA-135",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-014",
+   "target": "KSA-136",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-014",
+   "target": "KSA-137",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-014",
+   "target": "KSA-138",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-014",
+   "target": "KSA-139",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-014",
+   "target": "KSA-140",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-014",
+   "target": "KSA-141",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-015",
+   "target": "PC-049",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-015",
+   "target": "PC-050",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-015",
+   "target": "PC-051",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-015",
+   "target": "PC-052",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-015",
+   "target": "KSA-142",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-015",
+   "target": "KSA-143",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-015",
+   "target": "KSA-144",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-015",
+   "target": "KSA-145",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-015",
+   "target": "KSA-146",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-015",
+   "target": "KSA-147",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-015",
+   "target": "KSA-148",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-015",
+   "target": "KSA-149",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-015",
+   "target": "KSA-150",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-015",
+   "target": "KSA-151",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-015",
+   "target": "KSA-152",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-015",
+   "target": "KSA-153",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-016",
+   "target": "PC-053",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-016",
+   "target": "PC-054",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-016",
+   "target": "PC-055",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-016",
+   "target": "PC-056",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-016",
+   "target": "KSA-154",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-016",
+   "target": "KSA-155",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-016",
+   "target": "KSA-156",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-016",
+   "target": "KSA-157",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-016",
+   "target": "KSA-158",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-016",
+   "target": "KSA-159",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-016",
+   "target": "KSA-160",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-016",
+   "target": "KSA-161",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-016",
+   "target": "KSA-162",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-016",
+   "target": "KSA-163",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-017",
+   "target": "PC-057",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-017",
+   "target": "PC-058",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-017",
+   "target": "PC-059",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-017",
+   "target": "PC-060",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-017",
+   "target": "KSA-164",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-017",
+   "target": "KSA-165",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-017",
+   "target": "KSA-166",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-017",
+   "target": "KSA-167",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-017",
+   "target": "KSA-168",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-017",
+   "target": "KSA-169",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-017",
+   "target": "KSA-170",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-017",
+   "target": "KSA-171",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-017",
+   "target": "KSA-172",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-017",
+   "target": "KSA-173",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-017",
+   "target": "KSA-174",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-017",
+   "target": "KSA-175",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-017",
+   "target": "KSA-176",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-017",
+   "target": "KSA-177",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-018",
+   "target": "PC-061",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-018",
+   "target": "PC-062",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-018",
+   "target": "PC-063",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-018",
+   "target": "PC-064",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-018",
+   "target": "KSA-178",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-018",
+   "target": "KSA-179",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-018",
+   "target": "KSA-180",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-018",
+   "target": "KSA-181",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-018",
+   "target": "KSA-182",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-018",
+   "target": "KSA-183",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-018",
+   "target": "KSA-184",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-018",
+   "target": "KSA-185",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-018",
+   "target": "KSA-186",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-018",
+   "target": "KSA-187",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-018",
+   "target": "KSA-188",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-018",
+   "target": "KSA-189",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-019",
+   "target": "PC-065",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-019",
+   "target": "PC-066",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-019",
+   "target": "PC-067",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-019",
+   "target": "KSA-190",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-019",
+   "target": "KSA-191",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-019",
+   "target": "KSA-192",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-019",
+   "target": "KSA-193",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-019",
+   "target": "KSA-194",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-019",
+   "target": "KSA-195",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-019",
+   "target": "KSA-196",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-019",
+   "target": "KSA-197",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-019",
+   "target": "KSA-198",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-019",
+   "target": "KSA-199",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-020",
+   "target": "PC-068",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-020",
+   "target": "PC-069",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-020",
+   "target": "PC-070",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-020",
+   "target": "KSA-200",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-020",
+   "target": "KSA-201",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-020",
+   "target": "KSA-202",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-020",
+   "target": "KSA-203",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-020",
+   "target": "KSA-204",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-020",
+   "target": "KSA-205",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-020",
+   "target": "KSA-206",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-020",
+   "target": "KSA-207",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-020",
+   "target": "KSA-208",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-020",
+   "target": "KSA-209",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-021",
+   "target": "PC-071",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-021",
+   "target": "PC-072",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-021",
+   "target": "PC-073",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-021",
+   "target": "PC-074",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-021",
+   "target": "PC-075",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-021",
+   "target": "KSA-210",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-021",
+   "target": "KSA-211",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-021",
+   "target": "KSA-212",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-021",
+   "target": "KSA-213",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-021",
+   "target": "KSA-214",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-021",
+   "target": "KSA-215",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-021",
+   "target": "KSA-216",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-021",
+   "target": "KSA-217",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-021",
+   "target": "KSA-218",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-021",
+   "target": "KSA-219",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-021",
+   "target": "KSA-220",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-021",
+   "target": "KSA-221",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-021",
+   "target": "KSA-222",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-021",
+   "target": "KSA-223",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-022",
+   "target": "PC-076",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-022",
+   "target": "PC-077",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-022",
+   "target": "PC-078",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-022",
+   "target": "KSA-224",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-022",
+   "target": "KSA-225",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-022",
+   "target": "KSA-226",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-022",
+   "target": "KSA-227",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-022",
+   "target": "KSA-228",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-022",
+   "target": "KSA-229",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-022",
+   "target": "KSA-230",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-022",
+   "target": "KSA-231",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-022",
+   "target": "KSA-232",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-022",
+   "target": "KSA-233",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-022",
+   "target": "KSA-234",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-023",
+   "target": "PC-079",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-023",
+   "target": "PC-080",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-023",
+   "target": "PC-081",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-023",
+   "target": "KSA-235",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-023",
+   "target": "KSA-236",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-023",
+   "target": "KSA-237",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-023",
+   "target": "KSA-238",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-023",
+   "target": "KSA-239",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-023",
+   "target": "KSA-240",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-023",
+   "target": "KSA-241",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-023",
+   "target": "KSA-242",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-023",
+   "target": "KSA-243",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-024",
+   "target": "PC-082",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-024",
+   "target": "PC-083",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-024",
+   "target": "PC-084",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-024",
+   "target": "PC-085",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-024",
+   "target": "KSA-244",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-024",
+   "target": "KSA-245",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-024",
+   "target": "KSA-246",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-024",
+   "target": "KSA-247",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-024",
+   "target": "KSA-248",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-024",
+   "target": "KSA-249",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-024",
+   "target": "KSA-250",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-024",
+   "target": "KSA-251",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-025",
+   "target": "PC-086",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-025",
+   "target": "PC-087",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-025",
+   "target": "PC-088",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-025",
+   "target": "KSA-252",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-025",
+   "target": "KSA-253",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-025",
+   "target": "KSA-254",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-025",
+   "target": "KSA-255",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-025",
+   "target": "KSA-256",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-025",
+   "target": "KSA-257",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-025",
+   "target": "KSA-258",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-025",
+   "target": "KSA-259",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-025",
+   "target": "KSA-260",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-026",
+   "target": "PC-089",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-026",
+   "target": "PC-090",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-026",
+   "target": "PC-091",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-026",
+   "target": "KSA-261",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-026",
+   "target": "KSA-262",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-026",
+   "target": "KSA-263",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-026",
+   "target": "KSA-264",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-026",
+   "target": "KSA-265",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-026",
+   "target": "KSA-266",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-026",
+   "target": "KSA-267",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-026",
+   "target": "KSA-268",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-026",
+   "target": "KSA-269",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-026",
+   "target": "KSA-270",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-027",
+   "target": "PC-092",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-027",
+   "target": "PC-093",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-027",
+   "target": "PC-094",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-027",
+   "target": "KSA-271",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-027",
+   "target": "KSA-272",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-027",
+   "target": "KSA-273",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-027",
+   "target": "KSA-274",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-027",
+   "target": "KSA-275",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-027",
+   "target": "KSA-276",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-027",
+   "target": "KSA-277",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-027",
+   "target": "KSA-278",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-027",
+   "target": "KSA-279",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-027",
+   "target": "KSA-280",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-028",
+   "target": "PC-095",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-028",
+   "target": "PC-096",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-028",
+   "target": "PC-097",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-028",
+   "target": "KSA-281",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-028",
+   "target": "KSA-282",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-028",
+   "target": "KSA-283",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-028",
+   "target": "KSA-284",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-028",
+   "target": "KSA-285",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-028",
+   "target": "KSA-286",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-028",
+   "target": "KSA-287",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-028",
+   "target": "KSA-288",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-028",
+   "target": "KSA-289",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-029",
+   "target": "PC-098",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-029",
+   "target": "PC-099",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-029",
+   "target": "PC-100",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-029",
+   "target": "PC-101",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-029",
+   "target": "KSA-290",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-029",
+   "target": "KSA-291",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-029",
+   "target": "KSA-292",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-029",
+   "target": "KSA-293",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-029",
+   "target": "KSA-294",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-029",
+   "target": "KSA-295",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-029",
+   "target": "KSA-296",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-029",
+   "target": "KSA-297",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-029",
+   "target": "KSA-298",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-029",
+   "target": "KSA-299",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-030",
+   "target": "PC-102",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-030",
+   "target": "PC-103",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-030",
+   "target": "PC-104",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-030",
+   "target": "KSA-300",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-030",
+   "target": "KSA-301",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-030",
+   "target": "KSA-302",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-030",
+   "target": "KSA-303",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-030",
+   "target": "KSA-304",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-030",
+   "target": "KSA-305",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-030",
+   "target": "KSA-306",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-030",
+   "target": "KSA-307",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-030",
+   "target": "KSA-308",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-030",
+   "target": "KSA-309",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-031",
+   "target": "PC-105",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-031",
+   "target": "PC-106",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-031",
+   "target": "PC-107",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-031",
+   "target": "KSA-310",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-031",
+   "target": "KSA-311",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-031",
+   "target": "KSA-312",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-031",
+   "target": "KSA-313",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-031",
+   "target": "KSA-314",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-031",
+   "target": "KSA-315",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-031",
+   "target": "KSA-316",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-031",
+   "target": "KSA-317",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-031",
+   "target": "KSA-318",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-032",
+   "target": "PC-108",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-032",
+   "target": "PC-109",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-032",
+   "target": "PC-110",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-032",
+   "target": "KSA-319",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-032",
+   "target": "KSA-320",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-032",
+   "target": "KSA-321",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-032",
+   "target": "KSA-322",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-032",
+   "target": "KSA-323",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-032",
+   "target": "KSA-324",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-032",
+   "target": "KSA-325",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-032",
+   "target": "KSA-326",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-032",
+   "target": "KSA-327",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-032",
+   "target": "KSA-328",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-032",
+   "target": "KSA-329",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-032",
+   "target": "KSA-330",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-033",
+   "target": "PC-111",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-033",
+   "target": "PC-112",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-033",
+   "target": "PC-113",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-033",
+   "target": "PC-114",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-033",
+   "target": "PC-115",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-033",
+   "target": "KSA-331",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-033",
+   "target": "KSA-332",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-033",
+   "target": "KSA-333",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-033",
+   "target": "KSA-334",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-033",
+   "target": "KSA-335",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-033",
+   "target": "KSA-336",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-033",
+   "target": "KSA-337",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-033",
+   "target": "KSA-338",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-033",
+   "target": "KSA-339",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-033",
+   "target": "KSA-340",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-033",
+   "target": "KSA-341",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-034",
+   "target": "PC-116",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-034",
+   "target": "PC-117",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-034",
+   "target": "PC-118",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-034",
+   "target": "KSA-342",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-034",
+   "target": "KSA-343",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-034",
+   "target": "KSA-344",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-034",
+   "target": "KSA-345",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-034",
+   "target": "KSA-346",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-034",
+   "target": "KSA-347",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-034",
+   "target": "KSA-348",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-034",
+   "target": "KSA-349",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-034",
+   "target": "KSA-350",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-034",
+   "target": "KSA-351",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-035",
+   "target": "PC-119",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-035",
+   "target": "PC-120",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-035",
+   "target": "PC-121",
+   "type": "criterion_of"
+  },
+  {
+   "source": "CE-035",
+   "target": "KSA-352",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-035",
+   "target": "KSA-353",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-035",
+   "target": "KSA-354",
+   "type": "needs_knowledge"
+  },
+  {
+   "source": "CE-035",
+   "target": "KSA-355",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-035",
+   "target": "KSA-356",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-035",
+   "target": "KSA-357",
+   "type": "needs_skill"
+  },
+  {
+   "source": "CE-035",
+   "target": "KSA-358",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-035",
+   "target": "KSA-359",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-035",
+   "target": "KSA-360",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "CE-035",
+   "target": "KSA-361",
+   "type": "needs_attitude"
+  },
+  {
+   "source": "BC-001",
+   "target": "Area-1",
+   "type": "in_area"
+  },
+  {
+   "source": "BC-002",
+   "target": "Area-1",
+   "type": "in_area"
+  },
+  {
+   "source": "BC-003",
+   "target": "Area-1",
+   "type": "in_area"
+  },
+  {
+   "source": "BC-004",
+   "target": "Area-1",
+   "type": "in_area"
+  },
+  {
+   "source": "BC-005",
+   "target": "Area-1",
+   "type": "in_area"
+  },
+  {
+   "source": "BC-006",
+   "target": "Area-2",
+   "type": "in_area"
+  },
+  {
+   "source": "BC-007",
+   "target": "Area-2",
+   "type": "in_area"
+  },
+  {
+   "source": "BC-008",
+   "target": "Area-2",
+   "type": "in_area"
+  },
+  {
+   "source": "BC-009",
+   "target": "Area-2",
+   "type": "in_area"
+  },
+  {
+   "source": "BC-010",
+   "target": "Area-3",
+   "type": "in_area"
+  },
+  {
+   "source": "BC-011",
+   "target": "Area-3",
+   "type": "in_area"
+  },
+  {
+   "source": "BC-012",
+   "target": "Area-4",
+   "type": "in_area"
+  },
+  {
+   "source": "BC-013",
+   "target": "Area-4",
+   "type": "in_area"
+  },
+  {
+   "source": "BC-014",
+   "target": "Area-4",
+   "type": "in_area"
+  },
+  {
+   "source": "BC-015",
+   "target": "Area-4",
+   "type": "in_area"
+  },
+  {
+   "source": "BC-016",
+   "target": "Area-5",
+   "type": "in_area"
+  },
+  {
+   "source": "BC-017",
+   "target": "Area-5",
+   "type": "in_area"
+  },
+  {
+   "source": "BC-018",
+   "target": "Area-5",
+   "type": "in_area"
+  },
+  {
+   "source": "BC-019",
+   "target": "Area-5",
+   "type": "in_area"
+  },
+  {
+   "source": "BC-020",
+   "target": "Area-5",
+   "type": "in_area"
+  },
+  {
+   "source": "BC-021",
+   "target": "Area-6",
+   "type": "in_area"
+  },
+  {
+   "source": "BC-022",
+   "target": "Area-6",
+   "type": "in_area"
+  },
+  {
+   "source": "BC-023",
+   "target": "Area-7",
+   "type": "in_area"
+  },
+  {
+   "source": "BC-024",
+   "target": "Area-7",
+   "type": "in_area"
+  },
+  {
+   "source": "BC-025",
+   "target": "Area-7",
+   "type": "in_area"
+  },
+  {
+   "source": "BC-026",
+   "target": "Area-7",
+   "type": "in_area"
+  },
+  {
+   "source": "BC-027",
+   "target": "Area-8",
+   "type": "in_area"
+  },
+  {
+   "source": "BC-028",
+   "target": "Area-8",
+   "type": "in_area"
+  },
+  {
+   "source": "NCS-02",
+   "target": "NCS-0202",
+   "type": "subcategory"
+  },
+  {
+   "source": "NCS-02",
+   "target": "NCS-0201",
+   "type": "subcategory"
+  },
+  {
+   "source": "NCS-02",
+   "target": "NCS-0203",
+   "type": "subcategory"
+  },
+  {
+   "source": "NCS-02",
+   "target": "NCS-0204",
+   "type": "subcategory"
+  },
+  {
+   "source": "NCS-0202",
+   "target": "NCS-020203",
+   "type": "subcategory"
+  },
+  {
+   "source": "NCS-0202",
+   "target": "NCS-020201",
+   "type": "subcategory"
+  },
+  {
+   "source": "NCS-0202",
+   "target": "NCS-020202",
+   "type": "subcategory"
+  },
+  {
+   "source": "NCS-020203",
+   "target": "NCS-02020302",
+   "type": "subcategory"
+  },
+  {
+   "source": "NCS-020203",
+   "target": "NCS-02020301",
+   "type": "subcategory"
+  },
+  {
+   "source": "NCS-02020302",
+   "target": "CU-001",
+   "type": "unit_of"
+  },
+  {
+   "source": "NCS-02020302",
+   "target": "CU-002",
+   "type": "unit_of"
+  },
+  {
+   "source": "NCS-02020302",
+   "target": "CU-003",
+   "type": "unit_of"
+  },
+  {
+   "source": "NCS-02020302",
+   "target": "CU-004",
+   "type": "unit_of"
+  },
+  {
+   "source": "NCS-02020302",
+   "target": "CU-005",
+   "type": "unit_of"
+  },
+  {
+   "source": "NCS-02020302",
+   "target": "CU-006",
+   "type": "unit_of"
+  },
+  {
+   "source": "NCS-02020302",
+   "target": "CU-007",
+   "type": "unit_of"
+  },
+  {
+   "source": "NCS-02020302",
+   "target": "CU-008",
+   "type": "unit_of"
+  },
+  {
+   "source": "NCS-02020302",
+   "target": "CU-009",
+   "type": "unit_of"
+  },
+  {
+   "source": "NCS",
+   "target": "NCS-01",
+   "type": "subcategory"
+  },
+  {
+   "source": "NCS",
+   "target": "NCS-02",
+   "type": "subcategory"
+  },
+  {
+   "source": "NCS",
+   "target": "NCS-03",
+   "type": "subcategory"
+  },
+  {
+   "source": "NCS",
+   "target": "NCS-04",
+   "type": "subcategory"
+  },
+  {
+   "source": "NCS",
+   "target": "NCS-05",
+   "type": "subcategory"
+  },
+  {
+   "source": "NCS",
+   "target": "NCS-06",
+   "type": "subcategory"
+  },
+  {
+   "source": "NCS",
+   "target": "NCS-07",
+   "type": "subcategory"
+  },
+  {
+   "source": "NCS",
+   "target": "NCS-08",
+   "type": "subcategory"
+  },
+  {
+   "source": "NCS",
+   "target": "NCS-09",
+   "type": "subcategory"
+  },
+  {
+   "source": "NCS",
+   "target": "NCS-10",
+   "type": "subcategory"
+  },
+  {
+   "source": "NCS",
+   "target": "NCS-11",
+   "type": "subcategory"
+  },
+  {
+   "source": "NCS",
+   "target": "NCS-12",
+   "type": "subcategory"
+  },
+  {
+   "source": "NCS",
+   "target": "NCS-13",
+   "type": "subcategory"
+  },
+  {
+   "source": "NCS",
+   "target": "NCS-14",
+   "type": "subcategory"
+  },
+  {
+   "source": "NCS",
+   "target": "NCS-15",
+   "type": "subcategory"
+  },
+  {
+   "source": "NCS",
+   "target": "NCS-16",
+   "type": "subcategory"
+  },
+  {
+   "source": "NCS",
+   "target": "NCS-17",
+   "type": "subcategory"
+  },
+  {
+   "source": "NCS",
+   "target": "NCS-18",
+   "type": "subcategory"
+  },
+  {
+   "source": "NCS",
+   "target": "NCS-19",
+   "type": "subcategory"
+  },
+  {
+   "source": "NCS",
+   "target": "NCS-20",
+   "type": "subcategory"
+  },
+  {
+   "source": "NCS",
+   "target": "NCS-21",
+   "type": "subcategory"
+  },
+  {
+   "source": "NCS",
+   "target": "NCS-22",
+   "type": "subcategory"
+  },
+  {
+   "source": "NCS",
+   "target": "NCS-23",
+   "type": "subcategory"
+  },
+  {
+   "source": "NCS",
+   "target": "NCS-24",
+   "type": "subcategory"
+  }
+ ],
+ "standards": [
+  {
+   "label": "NCS(국가직무능력표준)",
+   "desc": "능력단위·능력단위요소·수행준거·지식·기술·태도 구조와 코드를 NCS 표준에 맞춤"
+  }
+ ],
+ "owl": {
+  "title": "NCS 사무행정 · 팀 시트 기반 온톨로지",
+  "comment": "팀 시트 2026-11-15 기준.",
+  "individuals": 596,
+  "object_properties": 8,
+  "datatype_properties": 3,
+  "classes": 710,
+  "record_type_classes": 10,
+  "scope_classes": 560,
+  "relation_group_classes": 140,
+  "max_depth": 8
+ }
+}

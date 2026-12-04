@@ -1,0 +1,65 @@
+.opalHero{background:#080c0b;color:#eff5f2;min-height:100svh;font:16px/1.5 system-ui,'Malgun Gothic',sans-serif;padding:0 clamp(12px,3vw,52px);box-sizing:border-box}
+.opalHero *{box-sizing:border-box}
+.opalHero a{color:inherit;text-decoration:none}
+.opalHero a:focus-visible{outline:3px solid #81dace;outline-offset:4px}
+.opalHero a:hover{color:#9cddd0}
+.opalHero header,.opalHero main{max-width:1260px;margin:auto}
+.opalHero header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #28332f;min-height:72px;gap:12px}
+.opalHero .brand,.opalHero nav,.opalHero .actions{display:flex;align-items:center;gap:12px}
+.opalHero .brand{font-size:19px;font-weight:700}
+.opalHero .brand svg{width:29px}
+.opalHero nav{font-size:14px;gap:clamp(9px,2vw,28px)}
+.opalHero .outline,.opalHero .mint{border:1px solid #364740;border-radius:6px;padding:8px 14px}
+.opalHero .copy{text-align:center;padding:clamp(38px,6vh,78px) 0 20px}
+.opalHero small,.opalHero em{color:#96d2c5;font-style:normal}
+.opalHero h1{font-size:clamp(26px,3.6vw,54px);line-height:1.2;letter-spacing:-.055em;margin:12px 0}
+.opalHero p{color:#a1b1aa;margin:0 0 18px}
+.opalHero .actions{justify-content:center;gap:9px}
+.opalHero .mint{background:#a9ddd1;color:#102a24}
+.opalHero .map{display:block;width:100%;max-height:43vh;min-height:235px;margin:4px auto 20px}
+.opalHero .features{border-top:1px solid #25302b;display:grid;grid-template-columns:repeat(3,1fr);padding:28px 0;text-align:center}
+.opalHero .features div{display:grid;justify-items:center;gap:4px}
+.opalHero .features svg{width:21px;height:21px;stroke:#8fd3c4;fill:none;stroke-width:1.6;margin-bottom:4px}
+.opalHero .features span{font-size:14px;color:#99aaa2}
+.opalHero .features strong{font-weight:550}
+@media(max-width:560px){.opalHero header{flex-wrap:wrap;padding:12px 0;gap:6px}
+.opalHero nav{font-size:13px;gap:10px}
+.opalHero .copy{padding-top:42px}
+.opalHero .map{min-height:0;margin:22px auto}
+.opalHero .map text{font-size:19px}
+.opalHero .features span{font-size:12px}
+.opalHero .features{padding:20px 0}
+.opalHero .outline{padding:6px 9px}
+}
+
+.opalHero small strong{font-weight:800;color:#d5fff4}.opalHero .copy p{max-width:48em;margin:0 auto 18px;word-break:keep-all}.opalHero h1{word-break:keep-all}
+.opalHero .actions .mint:hover,
+.opalHero .actions .mint:focus-visible {
+  background-color: #c1ecdf;
+  color: #102a24;
+}
+
+@keyframes opal-copy-enter {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes opal-map-enter {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes opal-branches-enter {
+  from { clip-path: inset(0 50%); }
+  to { clip-path: inset(0 0); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .opalHero .copy { animation: opal-copy-enter 800ms ease-out backwards; }
+  .opalHero .map > g[transform] { animation: opal-map-enter 850ms ease-out 800ms backwards; }
+  .opalHero .map > g[fill="none"] > circle { animation: opal-map-enter 700ms ease-out 1.5s backwards; }
+  .opalHero .map > g[fill="none"] > path { animation: opal-branches-enter 1.2s ease-in-out 1.6s backwards; }
+  .opalHero .map > circle { animation: opal-map-enter 450ms ease-out 2.55s backwards; }
+  .opalHero .map > text { animation: opal-map-enter 650ms ease-out 2.85s backwards; }
+  .opalHero .actions .mint { transition: background-color 140ms ease-out; }
+}

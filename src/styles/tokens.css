@@ -1,0 +1,45 @@
+/* 디자인 수정은 이 파일부터. 컴포넌트에서는 색상 값을 직접 쓰지 않음. */
+:root {
+  color-scheme: dark;
+  --bg: #000;
+  --surface: #191b1c;
+  --text: #fff;
+  --muted: #dae1e0;
+  --accent: #b7e1e3;
+  --accent-ink: #000;
+  --line: rgba(105, 113, 117, 0.35);
+  --selected: #e2f3f4;
+  --selected-ink: #000;
+  --focus: #b7e1e3;
+  --hover: #232829;
+  --danger: #f2aaaa;
+  --selection-bg: #b7e1e3;
+  --selection-text: #000;
+  --sidebar: 248px;
+  --header: 64px;
+  --radius: 3px;
+  --font: "Pretendard", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+}
+
+/* 밝은 배경의 선택 메뉴는 연민트 대신 짙은 청록으로 대비 확보. */
+:root[data-theme="light"] .navitem.active,
+:root[data-theme="light"] .job-link.active {
+  color: var(--focus);
+  background: var(--selected);
+}
+/* 라이트 모드는 동일한 화면에서 변수만 교체. 기본은 다크. */
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f3f7f6;
+  --surface: #fff;
+  --text: #000;
+  --muted: #1e6266;
+  --line: #dae1e0;
+  --selected: #e2f3f4;
+  --selected-ink: #000;
+  --focus: #1e6266;
+  --hover: #e9f0ef;
+  --danger: #a62f32;
+  --selection-bg: #000;
+  --selection-text: #b7e1e3;
+}

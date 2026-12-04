@@ -1,0 +1,433 @@
+/* 스코어링 산정 방식(/criteria) 전용. sc- 로 시작하고 tokens.css 변수만 사용한다. */
+.sc-page .ix-hero-sm h1 {
+  font-size: clamp(26px, 3.6vw, 36px);
+  text-wrap: balance;
+}
+.sc-page .ix-hero p {
+  max-width: 900px;
+  line-height: 1.8;
+}
+.sc-page .ix-hero b,
+.sc-page .ix-section b {
+  color: var(--text);
+}
+
+/* 01 연결 예시 */
+.sc-flow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1.3fr);
+  align-items: center;
+  gap: 12px;
+}
+.sc-node {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  padding: 14px 16px;
+  display: grid;
+  gap: 4px;
+}
+.sc-node small {
+  color: var(--muted);
+  font-size: 12px;
+}
+.sc-node strong {
+  font-size: 15px;
+  line-height: 1.45;
+}
+.sc-node-onto {
+  border-color: var(--focus);
+  color: var(--text);
+}
+.sc-node-onto svg {
+  color: var(--focus);
+}
+.sc-arrow {
+  color: var(--focus);
+}
+.sc-split {
+  display: grid;
+  gap: 8px;
+}
+.sc-full {
+  border-left: 4px solid var(--focus);
+}
+.sc-part {
+  border-left: 4px solid var(--b-radar-wait, #c38a3a);
+}
+
+/* 태그·칩 */
+.sc-tag {
+  justify-self: start;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border: 1px solid currentColor;
+}
+.sc-tag.ok {
+  color: var(--focus);
+}
+.sc-tag.wait {
+  color: #c38a3a;
+}
+.sc-tag.off {
+  color: var(--muted);
+}
+:root[data-theme="light"] .sc-tag.wait {
+  color: #a8641a;
+}
+.sc-chip {
+  font-size: 12px;
+  padding: 2px 10px;
+  border: 1px solid var(--line);
+  background: color-mix(in srgb, var(--focus) 10%, transparent);
+  white-space: nowrap;
+}
+
+/* 02 정량 / 정성 */
+.sc-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.sc-card {
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--focus);
+  background: var(--surface);
+  padding: 20px 22px;
+  display: grid;
+  gap: 12px;
+  align-content: start;
+}
+.sc-card header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.sc-card header svg {
+  color: var(--focus);
+}
+.sc-card h3 {
+  margin: 0;
+  font-size: 19px;
+}
+.sc-card p {
+  margin: 0;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.sc-point {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  padding: 10px 12px;
+  background: color-mix(in srgb, var(--focus) 8%, transparent);
+  color: var(--text) !important;
+  font-size: 14px;
+}
+.sc-point svg {
+  flex: none;
+  margin-top: 4px;
+  color: var(--focus);
+}
+
+/* 03 검토 단계 */
+.sc-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+.sc-steps li {
+  display: flex;
+  gap: 12px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  padding: 16px;
+}
+.sc-step-no {
+  flex: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  background: var(--focus);
+  color: var(--surface);
+}
+.sc-steps strong {
+  font-size: 16px;
+}
+.sc-steps p {
+  margin: 6px 0 0;
+  color: var(--muted);
+  line-height: 1.65;
+  font-size: 14px;
+}
+.sc-compare {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+.sc-ne {
+  font-weight: 700;
+  color: var(--muted);
+}
+.sc-reference {
+  border: 1px dashed var(--focus);
+  padding: 16px 20px;
+  display: grid;
+  gap: 10px;
+}
+.sc-reference h3 {
+  margin: 0;
+  font-size: 15px;
+  color: var(--focus);
+}
+:root[data-theme="light"] .sc-reference h3 {
+  color: var(--text);
+}
+.sc-reference p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+/* 표(소개 화면 비교표와 같은 모양) */
+.sc-table {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  font-size: 14px;
+  background: var(--bg);
+}
+.sc-table > div {
+  display: grid;
+  grid-template-columns: var(--sc-cols);
+  border-top: 1px solid var(--line);
+}
+.sc-table > div:first-child {
+  border-top: 0;
+}
+.sc-table span[role] {
+  padding: 12px 14px;
+  line-height: 1.65;
+  min-width: 0;
+}
+.sc-table-head {
+  background: color-mix(in srgb, var(--focus) 12%, var(--surface));
+  font-weight: 700;
+}
+.sc-table [role="rowheader"] {
+  font-weight: 700;
+  background: var(--surface);
+}
+.sc-table [role="cell"] {
+  color: var(--muted);
+}
+.sc-table [role="cell"] b {
+  color: var(--text);
+}
+.sc-max {
+  color: var(--focus) !important;
+  font-size: 16px;
+}
+
+/* 점수 단계 칩 */
+.sc-points {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+.sc-points small {
+  color: var(--muted);
+  font-size: 12px;
+}
+.sc-pt {
+  display: inline-block;
+  min-width: 28px;
+  text-align: center;
+  padding: 1px 7px;
+  font-weight: 700;
+  font-size: 13px;
+  border-radius: 3px;
+}
+.sc-pt.t1 {
+  background: var(--focus);
+  color: var(--surface);
+}
+.sc-pt.t2 {
+  background: color-mix(in srgb, var(--focus) 55%, var(--surface));
+  color: var(--text);
+}
+.sc-pt.t3 {
+  background: color-mix(in srgb, var(--focus) 22%, var(--surface));
+  color: var(--text);
+}
+.sc-pt.z {
+  background: color-mix(in srgb, var(--muted) 18%, var(--surface));
+  color: var(--muted);
+}
+.sc-legend {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+.sc-rubric {
+  display: grid;
+  gap: 8px;
+}
+.sc-rubric h3 {
+  margin: 8px 0 0;
+  font-size: 17px;
+  padding-left: 10px;
+  border-left: 4px solid var(--focus);
+}
+
+/* 배점 막대 */
+.sc-score-bar {
+  display: flex;
+  gap: 4px;
+  height: 44px;
+}
+.sc-seg {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 14px;
+  background: color-mix(in srgb, var(--focus) 30%, var(--surface));
+  color: var(--text);
+  min-width: 0;
+  white-space: nowrap;
+}
+
+/* 강조 문단·범위 안내 */
+.sc-callout {
+  margin: 0;
+  padding: 14px 18px;
+  border-left: 4px solid var(--focus);
+  background: color-mix(in srgb, var(--focus) 8%, transparent);
+  line-height: 1.8;
+  color: var(--muted);
+  max-width: 900px;
+}
+.sc-callout b {
+  color: var(--text);
+}
+.sc-scope {
+  margin-top: 14px !important;
+  font-size: 14px;
+  padding: 10px 14px;
+  border: 1px dashed var(--line);
+  max-width: 900px !important;
+}
+.sc-scope code {
+  font-size: 13px;
+  padding: 1px 6px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+.sc-lead {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* R004 사례 타임라인 */
+.sc-timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  counter-reset: tl;
+}
+.sc-timeline li {
+  position: relative;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  padding: 16px 18px 18px;
+  display: grid;
+  gap: 8px;
+  align-content: start;
+}
+.sc-timeline li + li {
+  border-left: 0;
+}
+.sc-timeline li.now {
+  border: 2px solid var(--focus);
+}
+.sc-tl-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--focus);
+}
+.sc-tl-label b {
+  font-size: 18px;
+  color: var(--text);
+}
+.sc-timeline p {
+  margin: 0;
+  line-height: 1.65;
+  color: var(--muted);
+  font-size: 14px;
+}
+.sc-timeline p b {
+  color: var(--text);
+}
+.sc-change {
+  justify-self: start;
+  font-size: 13px;
+  padding: 3px 10px;
+  background: color-mix(in srgb, var(--focus) 12%, transparent);
+}
+.sc-change s {
+  color: var(--muted);
+}
+.sc-tag.bad {
+  color: var(--danger);
+}
+
+@media (max-width: 900px) {
+  .sc-timeline {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .sc-timeline li + li {
+    border-left: 1px solid var(--line);
+    border-top: 0;
+  }
+  .sc-timeline li.now {
+    border: 2px solid var(--focus);
+  }
+  .sc-table > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .sc-table-head {
+    display: none !important;
+  }
+  .sc-table [role="cell"] {
+    padding-top: 0 !important;
+  }
+
+  .sc-flow {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .sc-arrow {
+    transform: rotate(90deg);
+    justify-self: center;
+  }
+  .sc-cards,
+  .sc-steps {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

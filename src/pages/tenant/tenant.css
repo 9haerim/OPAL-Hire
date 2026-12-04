@@ -1,0 +1,200 @@
+/* 기관 관리 화면. 공통 색 변수만 사용 */
+.tenant-switch {
+  margin: 18px 0 0;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  display: grid;
+  gap: 6px;
+}
+.tenant-switch-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.tenant-switch select {
+  width: 100%;
+  font-size: 14px;
+}
+.tenant-switch small {
+  font-size: 12px;
+}
+.tenant-switch-link {
+  font-size: 13px;
+  color: var(--focus);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.tenant-tab {
+  background: none;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  font-size: 15px;
+  color: inherit;
+}
+.tenant-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 14px;
+}
+.tenant-card {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  padding: 18px 20px;
+  display: grid;
+  gap: 10px;
+  align-content: start;
+}
+.tenant-card.active {
+  border-color: var(--focus);
+}
+.tenant-card h2 {
+  font-size: 18px;
+  margin: 0;
+}
+.tenant-card > button {
+  justify-self: start;
+}
+.tenant-flags {
+  gap: 6px;
+}
+.tenant-stack {
+  display: grid;
+  gap: 20px;
+}
+.tenant-summary h2 {
+  margin: 0 0 4px;
+}
+.tenant-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.tenant-table th,
+.tenant-table td {
+  text-align: left;
+  padding: 10px;
+  border-bottom: 1px solid var(--line);
+}
+.tenant-table td.row {
+  gap: 4px;
+}
+.table-wrap {
+  overflow-x: auto;
+}
+.tenant-note {
+  font-size: 13px;
+}
+.tenant-form {
+  display: grid;
+  gap: 14px;
+  max-width: 560px;
+}
+.tenant-form > button {
+  justify-self: start;
+}
+.tenant-form small {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+}
+.error-text {
+  color: var(--danger);
+}
+.ok-text {
+  color: var(--focus);
+}
+.tenant-link {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  border: 1px solid var(--line);
+  padding: 8px 10px;
+  max-width: 100%;
+}
+.tenant-link code {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 13px;
+  flex: 1;
+  min-width: 0;
+}
+.tenant-list {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+  font-size: 14px;
+}
+.tenant-list li {
+  border-top: 1px solid var(--line);
+  padding-top: 8px;
+  gap: 8px;
+}
+.tenant-roles {
+  border: 0;
+  padding: 0;
+  margin: 0 0 12px;
+  display: grid;
+  gap: 8px;
+}
+.tenant-dl {
+  display: grid;
+  grid-template-columns: 84px minmax(0, 1fr);
+  gap: 4px 10px;
+  margin: 0;
+  font-size: 14px;
+}
+.tenant-dl dt {
+  color: var(--muted);
+}
+.tenant-dl dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.tenant-page .notice svg {
+  vertical-align: -3px;
+}
+.tenant-form.two {
+  max-width: none;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: end;
+}
+.tenant-form h3 {
+  margin: 0;
+}
+.tenant-card h3 {
+  font-size: 17px;
+  margin: 0;
+}
+.tenant-inline {
+  color: var(--focus);
+  text-decoration: underline;
+  padding: 2px 4px;
+}
+.notice-text {
+  color: var(--focus);
+}
+.tenant-diff {
+  display: block;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 760px) {
+  .tenant-form.two {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* 시연 탭: 버튼을 글자 너비로 */
+.tenant-inline-btn {
+  justify-self: start;
+  width: auto;
+}

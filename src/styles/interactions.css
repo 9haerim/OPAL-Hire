@@ -1,0 +1,192 @@
+/*
+ * 버튼·메뉴·탭의 마우스 반응과 알림 표시.
+ * 기본 색상은 tokens.css의 변수를 사용.
+ */
+
+/* 마우스를 올렸을 때 사용할 색상 */
+:root {
+  --interaction-hover: #253233;
+  --primary-hover: #d2edef;
+}
+
+:root[data-theme="light"] {
+  --interaction-hover: #dcebed;
+  --primary-hover: #9fcfd2;
+}
+
+/* 아이콘이 버튼 내부 공간 때문에 눌리지 않도록 고정 */
+button > svg,
+.button > svg {
+  flex-shrink: 0;
+}
+
+/* 버튼 색상 변화 */
+button,
+.button,
+.sidebar .job-link,
+.sidebar summary,
+.sidebar .profile,
+.tabs .tab {
+  transition:
+    background-color 140ms ease,
+    border-color 140ms ease,
+    color 140ms ease;
+}
+
+button:not(:disabled):hover,
+a.button:hover {
+  background-color: var(--interaction-hover);
+}
+
+button.primary:not(:disabled):hover,
+a.button.primary:hover {
+  background-color: var(--primary-hover);
+  border-color: var(--primary-hover);
+  color: var(--accent-ink);
+}
+
+/* 왼쪽의 진행 중인 공고·종료된 공고 제목 */
+.sidebar summary {
+  padding-top: 5px;
+  padding-bottom: 5px;
+  border-radius: var(--radius);
+}
+
+.sidebar summary:hover {
+  background-color: var(--interaction-hover);
+  color: var(--text);
+}
+
+/* 왼쪽의 개별 공고 링크 */
+.sidebar a.job-link:hover,
+:root[data-theme="light"] .sidebar a.job-link:hover {
+  background-color: var(--interaction-hover);
+}
+
+/* 선택된 공고는 마우스를 올려도 선택 표시 유지 */
+.sidebar a.job-link.active:hover {
+  color: var(--focus);
+  border-left-color: var(--focus);
+}
+
+/* 프로필 링크 */
+.sidebar .profile:hover {
+  background-color: var(--interaction-hover);
+}
+
+/* 공고 관리·담당자·이력서·지원자 등의 탭 */
+.tabs {
+  gap: 12px;
+}
+
+.tabs .tab {
+  padding: 12px 14px;
+}
+
+.tabs .tab:hover {
+  background-color: var(--interaction-hover);
+  color: var(--text);
+}
+
+/* 현재 선택한 탭의 밑줄은 유지 */
+.tabs .tab.active:hover {
+  color: var(--focus);
+  border-bottom-color: var(--focus);
+}
+
+/* 키보드로 이동할 때도 선택 위치 표시 */
+.sidebar summary:focus-visible,
+.sidebar a.job-link:focus-visible,
+.tabs .tab:focus-visible,
+button:focus-visible,
+a.button:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+/* 상단 아이콘 버튼은 화면 폭이 좁아져도 크기 유지 */
+.topbar .icon {
+  flex-shrink: 0;
+}
+
+/*
+ * 알림 버튼:
+ * 종 아이콘은 19px로 고정.
+ * 건수는 아이콘 옆 공간을 차지하지 않고 오른쪽 위에 겹쳐 표시.
+ */
+.topbar button[aria-controls="invitation-notifications"] {
+  position: relative;
+  width: 38px;
+  height: 38px;
+  min-width: 38px;
+  padding: 8px;
+  overflow: visible;
+}
+
+.topbar button[aria-controls="invitation-notifications"] > svg {
+  width: 19px;
+  height: 19px;
+  flex: 0 0 19px;
+}
+
+.topbar button[aria-controls="invitation-notifications"] > span {
+  position: absolute;
+  top: -3px;
+  right: -5px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--bg);
+  border-radius: 9px;
+  background-color: var(--accent);
+  color: var(--accent-ink);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1;
+  pointer-events: none;
+}
+
+/* 인증 메일 안내 */
+.auth .email-help {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.auth .resend-result {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* 작은 화면에서도 탭 클릭 영역 유지 */
+@media (max-width: 760px) {
+  .tabs {
+    gap: 6px;
+  }
+
+  .tabs .tab {
+    padding: 11px 12px;
+  }
+}
+
+/* 움직임 최소화 설정을 사용하는 경우 */
+@media (prefers-reduced-motion: reduce) {
+  button,
+  .button,
+  .sidebar .job-link,
+  .sidebar summary,
+  .sidebar .profile,
+  .tabs .tab {
+    transition: none;
+  }
+}
+/* 상단 로고: 소개 화면과 같은 이미지. 크기는 여기에서 조절. */
+.brand-logo {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
